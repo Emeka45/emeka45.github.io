@@ -1,19 +1,57 @@
 {
-  "started_utc": "2026-11-28T11:12:58.821675+00:00",
-  "finished_utc": "2026-11-28T11:13:18.323668+00:00",
+  "started_utc": "2026-11-29T11:17:34.485933+00:00",
+  "finished_utc": "2026-11-29T11:17:47.020523+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
-  "feed_success_count": 30,
-  "feed_failure_count": 0,
-  "feed_failures": [],
-  "total_items": 355,
-  "fresh_items": 333,
-  "corroborated_candidates": 3,
-  "published_count": 3,
+  "feed_success_count": 23,
+  "feed_failure_count": 7,
+  "feed_failures": [
+    {
+      "category": "Nigeria Politics",
+      "url": "https://thereporter.com.ng/rss/category/politics",
+      "error": "mismatched tag: line 93, column 2"
+    },
+    {
+      "category": "Education",
+      "url": "https://thereporter.com.ng/rss/category/education",
+      "error": "mismatched tag: line 93, column 2"
+    },
+    {
+      "category": "Business & Economy",
+      "url": "https://thereporter.com.ng/rss/category/business",
+      "error": "mismatched tag: line 93, column 2"
+    },
+    {
+      "category": "Security & Crime",
+      "url": "https://thereporter.com.ng/rss/category/security",
+      "error": "mismatched tag: line 93, column 2"
+    },
+    {
+      "category": "Health",
+      "url": "https://thereporter.com.ng/rss/category/health",
+      "error": "mismatched tag: line 93, column 2"
+    },
+    {
+      "category": "Agriculture",
+      "url": "https://thereporter.com.ng/rss/category/agriculture",
+      "error": "mismatched tag: line 93, column 2"
+    },
+    {
+      "category": "Sports",
+      "url": "https://thereporter.com.ng/rss/category/sports-2",
+      "error": "mismatched tag: line 93, column 2"
+    }
+  ],
+  "total_items": 259,
+  "fresh_items": 252,
+  "corroborated_candidates": 5,
+  "published_count": 5,
   "published_titles": [
-    "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-    "The best Black Friday deals Ars could find",
-    "Yooka-Laylee’s free upgrade is skipping Xbox"
+    "Costa Rica bars UN Special Rapporteur from entering country for award",
+    "2027: Ogun ADC gov candidate warns against suppressing people’s will",
+    "Almost every great Black Friday deal is still available",
+    "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+    "Argentina's bid to stop Falklands oil drilling rejected"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }

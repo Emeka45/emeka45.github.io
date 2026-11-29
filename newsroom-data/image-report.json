@@ -1,34 +1,50 @@
 {
-  "finished_utc": "2026-11-28T11:13:19.233410+00:00",
+  "finished_utc": "2026-11-29T11:17:48.337447+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
-  "missing_before_run": 3,
-  "attempted": 3,
+  "missing_before_run": 5,
+  "attempted": 5,
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-11-28-yooka-laylee-s-free-upgrade-is-skipping-xbox-52b7767c84.html",
-      "image": "news/images/2026-11-28-yooka-laylee-s-free-upgrade-is-skipping-xbox-52b7767c84-source.jpg",
-      "bytes": 175299,
+      "article": "2026-11-29-they-just-kept-killing-ex-president-s-murder-trial-to-re-open-memories-of-violent-drug-war-9a39ede7b7.html",
+      "image": "news/images/2026-11-29-they-just-kept-killing-ex-president-s-murder-trial-to-re-open-memories-of-violent-drug-war-9a39ede7b7-source.jpg",
+      "bytes": 108922,
       "provider": "Original news source",
-      "source_url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/V1-scaled-1.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+      "source_url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
     },
     {
-      "article": "2026-11-28-the-best-black-friday-deals-ars-could-find-c0e99f7cd8.html",
-      "image": "news/images/2026-11-28-the-best-black-friday-deals-ars-could-find-c0e99f7cd8-source.jpg",
-      "bytes": 94305,
+      "article": "2026-11-29-costa-rica-bars-un-special-rapporteur-from-entering-country-for-award-2d9cfb0fbb.html",
+      "image": "news/images/2026-11-29-costa-rica-bars-un-special-rapporteur-from-entering-country-for-award-2d9cfb0fbb-source.jpg",
+      "bytes": 4476972,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-1152x648-1795796083.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png"
     },
     {
-      "article": "2026-11-28-canada-s-top-court-largely-upholds-quebec-ban-on-religious-symbols-for-public-servants-204398c0d5.html",
-      "image": "news/images/2026-11-28-canada-s-top-court-largely-upholds-quebec-ban-on-religious-symbols-for-public-servants-204398c0d5-source.jpg",
-      "bytes": 135620,
+      "article": "2026-11-29-argentina-s-bid-to-stop-falklands-oil-drilling-rejected-e4473c9af4.html",
+      "image": "news/images/2026-11-29-argentina-s-bid-to-stop-falklands-oil-drilling-rejected-e4473c9af4-source.jpg",
+      "bytes": 163414,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b5e9/live/7ddd01c0-ea82-11f1-a739-457c2295eaba.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+    },
+    {
+      "article": "2026-11-29-almost-every-great-black-friday-deal-is-still-available-349b669d41.html",
+      "image": "news/images/2026-11-29-almost-every-great-black-friday-deal-is-still-available-349b669d41-source.jpg",
+      "bytes": 182296,
+      "provider": "Original news source",
+      "source_url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "article": "2026-11-29-2027-ogun-adc-gov-candidate-warns-against-suppressing-people-s-will-eea8597f20.html",
+      "image": "news/images/2026-11-29-2027-ogun-adc-gov-candidate-warns-against-suppressing-people-s-will-eea8597f20-source.jpg",
+      "bytes": 73012,
+      "provider": "Original news source",
+      "source_url": "https://punchng.com/2027-ogun-adc-gov-candidate-warns-against-suppressing-peoples-will/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/11/29093718/IMG-20261128-WA0141_1795941438-852x630.webp"
     }
   ],
   "openverse_photos": [],
