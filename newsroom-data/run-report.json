@@ -1,57 +1,21 @@
 {
-  "started_utc": "2026-11-29T11:17:34.485933+00:00",
-  "finished_utc": "2026-11-29T11:17:47.020523+00:00",
+  "started_utc": "2026-11-30T12:43:36.291169+00:00",
+  "finished_utc": "2026-11-30T12:43:52.998160+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
-  "feed_success_count": 23,
-  "feed_failure_count": 7,
-  "feed_failures": [
-    {
-      "category": "Nigeria Politics",
-      "url": "https://thereporter.com.ng/rss/category/politics",
-      "error": "mismatched tag: line 93, column 2"
-    },
-    {
-      "category": "Education",
-      "url": "https://thereporter.com.ng/rss/category/education",
-      "error": "mismatched tag: line 93, column 2"
-    },
-    {
-      "category": "Business & Economy",
-      "url": "https://thereporter.com.ng/rss/category/business",
-      "error": "mismatched tag: line 93, column 2"
-    },
-    {
-      "category": "Security & Crime",
-      "url": "https://thereporter.com.ng/rss/category/security",
-      "error": "mismatched tag: line 93, column 2"
-    },
-    {
-      "category": "Health",
-      "url": "https://thereporter.com.ng/rss/category/health",
-      "error": "mismatched tag: line 93, column 2"
-    },
-    {
-      "category": "Agriculture",
-      "url": "https://thereporter.com.ng/rss/category/agriculture",
-      "error": "mismatched tag: line 93, column 2"
-    },
-    {
-      "category": "Sports",
-      "url": "https://thereporter.com.ng/rss/category/sports-2",
-      "error": "mismatched tag: line 93, column 2"
-    }
-  ],
-  "total_items": 259,
-  "fresh_items": 252,
-  "corroborated_candidates": 5,
+  "feed_success_count": 30,
+  "feed_failure_count": 0,
+  "feed_failures": [],
+  "total_items": 355,
+  "fresh_items": 332,
+  "corroborated_candidates": 7,
   "published_count": 5,
   "published_titles": [
-    "Costa Rica bars UN Special Rapporteur from entering country for award",
-    "2027: Ogun ADC gov candidate warns against suppressing people’s will",
-    "Almost every great Black Friday deal is still available",
-    "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-    "Argentina's bid to stop Falklands oil drilling rejected"
+    "North Korea’s Kim to visit China for talks with Xi Jinping",
+    "RuneScape breached, dev says change your password ASAP",
+    "What you need to know about Rodrigo Duterte’s historic ICC trial",
+    "Red Dead Redemption 2 Hits New Player Record on Steam Amid GTA 6 Frenzy",
+    "Jensen Huang scheduled to testify before Congress this week"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
