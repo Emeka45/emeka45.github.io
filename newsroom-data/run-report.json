@@ -1,21 +1,21 @@
 {
-  "started_utc": "2026-12-01T20:13:10.451074+00:00",
-  "finished_utc": "2026-12-01T20:13:21.711192+00:00",
+  "started_utc": "2026-12-03T01:23:24.814119+00:00",
+  "finished_utc": "2026-12-03T01:23:39.466866+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
   "feed_failure_count": 0,
   "feed_failures": [],
   "total_items": 355,
-  "fresh_items": 332,
+  "fresh_items": 335,
   "corroborated_candidates": 7,
   "published_count": 5,
   "published_titles": [
-    "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
-    "Blizzard Shakeup Suggests Diablo and StarCraft Will Get the WoW: Forever Treatment",
-    "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-    "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-    "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang"
+    "North Korea and China pledged closer ties in Kim's first state visit",
+    "25 riverine communities pledge support for NDP candidate",
+    "Southwest Christian Leaders Back Tinubu’s Reforms, 2027 Re-election - TVC News",
+    "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+    "Here's what we know about China's recent test of a space weapon"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }

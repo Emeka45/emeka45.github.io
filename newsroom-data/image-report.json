@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-01T20:13:25.393464+00:00",
+  "finished_utc": "2026-12-03T01:23:40.948187+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,44 +7,44 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-01-why-is-ex-philippines-president-rodrigo-duterte-on-trial-at-the-icc-767d0ad65a.html",
-      "image": "news/images/2026-12-01-why-is-ex-philippines-president-rodrigo-duterte-on-trial-at-the-icc-767d0ad65a-source.jpg",
-      "bytes": 71153,
+      "article": "2026-12-03-southwest-christian-leaders-back-tinubu-s-reforms-2027-re-election-tvc-news-2c0b339c6b.html",
+      "image": "news/images/2026-12-03-southwest-christian-leaders-back-tinubu-s-reforms-2027-re-election-tvc-news-2c0b339c6b-source.jpg",
+      "bytes": 43618,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6732/live/9fd22530-ecf8-11f1-99b6-a35a62fa4264.jpg"
+      "source_url": "https://punchng.com/2027-why-we-are-championing-tinubus-re-election-oborevwori/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/04/05103035/Samuel-Omotere-and-Agency-Report-720x630.jpeg"
     },
     {
-      "article": "2026-12-01-kim-jong-un-holds-talks-with-xi-jinping-during-first-state-visit-to-china-b12a75ee9f.html",
-      "image": "news/images/2026-12-01-kim-jong-un-holds-talks-with-xi-jinping-during-first-state-visit-to-china-b12a75ee9f-source.jpg",
-      "bytes": 60221,
+      "article": "2026-12-03-north-korea-and-china-pledged-closer-ties-in-kim-s-first-state-visit-ee26f95ab6.html",
+      "image": "news/images/2026-12-03-north-korea-and-china-pledged-closer-ties-in-kim-s-first-state-visit-ee26f95ab6-source.jpg",
+      "bytes": 90880,
       "provider": "Original news source",
-      "source_url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-      "image_url": "https://i.guim.co.uk/img/media/bfcba895d8add97e57ded7214c33d8158295cfe5/1281_960_5357_4288/master/5357.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=63973cb701d01974f1517cc30d559f75"
+      "source_url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
     },
     {
-      "article": "2026-12-01-jensen-huang-i-do-not-believe-that-i-ever-provided-secret-info-to-alice-huang-efe0c859e5.html",
-      "image": "news/images/2026-12-01-jensen-huang-i-do-not-believe-that-i-ever-provided-secret-info-to-alice-huang-efe0c859e5-source.jpg",
-      "bytes": 106561,
+      "article": "2026-12-03-here-s-what-we-know-about-china-s-recent-test-of-a-space-weapon-c5f28566a5.html",
+      "image": "news/images/2026-12-03-here-s-what-we-know-about-china-s-recent-test-of-a-space-weapon-c5f28566a5-source.jpg",
+      "bytes": 73161,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg"
+      "source_url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg"
     },
     {
-      "article": "2026-12-01-february-s-steam-next-fest-is-canceled-as-valve-is-swamped-by-ai-slop-52a00e8106.html",
-      "image": "news/images/2026-12-01-february-s-steam-next-fest-is-canceled-as-valve-is-swamped-by-ai-slop-52a00e8106-source.jpg",
-      "bytes": 230142,
+      "article": "2026-12-03-google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost-c4eff1ed53.html",
+      "image": "news/images/2026-12-03-google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost-c4eff1ed53-source.jpg",
+      "bytes": 52919,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png"
+      "source_url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
     },
     {
-      "article": "2026-12-01-blizzard-shakeup-suggests-diablo-and-starcraft-will-get-the-wow-forever-treatment-364078c1c2.html",
-      "image": "news/images/2026-12-01-blizzard-shakeup-suggests-diablo-and-starcraft-will-get-the-wow-forever-treatment-364078c1c2-source.jpg",
-      "bytes": 2722962,
+      "article": "2026-12-03-25-riverine-communities-pledge-support-for-ndp-candidate-79684b672f.html",
+      "image": "news/images/2026-12-03-25-riverine-communities-pledge-support-for-ndp-candidate-79684b672f-source.jpg",
+      "bytes": 30114,
       "provider": "Original news source",
-      "source_url": "https://www.polygon.com/blizzard-wow-forever-diablo-starcraft-holly-longdale/",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/wow_forever_dwarfshaman_launchart-1.png?w=1600&h=900&fit=crop"
+      "source_url": "https://punchng.com/25-riverine-communities-pledge-support-for-ndp-candidate/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://punchng.com/wp-content/uploads/2026/06/IMG-20250320-WA0037-1024x630.webp"
     }
   ],
   "openverse_photos": [],
