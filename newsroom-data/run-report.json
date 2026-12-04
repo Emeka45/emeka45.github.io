@@ -1,21 +1,21 @@
 {
-  "started_utc": "2026-12-03T01:23:24.814119+00:00",
-  "finished_utc": "2026-12-03T01:23:39.466866+00:00",
+  "started_utc": "2026-12-04T03:46:53.755060+00:00",
+  "finished_utc": "2026-12-04T03:47:11.483008+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
   "feed_failure_count": 0,
   "feed_failures": [],
   "total_items": 355,
-  "fresh_items": 335,
-  "corroborated_candidates": 7,
+  "fresh_items": 334,
+  "corroborated_candidates": 5,
   "published_count": 5,
   "published_titles": [
-    "North Korea and China pledged closer ties in Kim's first state visit",
-    "25 riverine communities pledge support for NDP candidate",
-    "Southwest Christian Leaders Back Tinubu’s Reforms, 2027 Re-election - TVC News",
-    "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-    "Here's what we know about China's recent test of a space weapon"
+    "9 big moments from Jensen Huang’s hearing",
+    "Nigerian Celebrities Speak Out on Hardship, Tinubu and the 2027 Elections - within nigeria",
+    "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+    "2027: Group urges political parties to embrace mediation, warns against electoral violence",
+    "Kebbi ADC secretary, supporters defect to APC"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }

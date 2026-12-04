@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-03T01:23:40.948187+00:00",
+  "finished_utc": "2026-12-04T03:47:13.390035+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,44 +7,44 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-03-southwest-christian-leaders-back-tinubu-s-reforms-2027-re-election-tvc-news-2c0b339c6b.html",
-      "image": "news/images/2026-12-03-southwest-christian-leaders-back-tinubu-s-reforms-2027-re-election-tvc-news-2c0b339c6b-source.jpg",
-      "bytes": 43618,
+      "article": "2026-12-04-nigerian-celebrities-speak-out-on-hardship-tinubu-and-the-2027-elections-within-nigeria-f2e67baf65.html",
+      "image": "news/images/2026-12-04-nigerian-celebrities-speak-out-on-hardship-tinubu-and-the-2027-elections-within-nigeria-f2e67baf65-source.jpg",
+      "bytes": 35861,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/2027-why-we-are-championing-tinubus-re-election-oborevwori/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/04/05103035/Samuel-Omotere-and-Agency-Report-720x630.jpeg"
+      "source_url": "https://thereporter.com.ng/ndc-accuses-apc-marginalising-bayelsa-ahead-2027-elections",
+      "image_url": "https://dailytrust.com/wp-content/uploads/2026/04/ndc-logo-Nigeria-Democratic-Congress.jpeg"
     },
     {
-      "article": "2026-12-03-north-korea-and-china-pledged-closer-ties-in-kim-s-first-state-visit-ee26f95ab6.html",
-      "image": "news/images/2026-12-03-north-korea-and-china-pledged-closer-ties-in-kim-s-first-state-visit-ee26f95ab6-source.jpg",
-      "bytes": 90880,
+      "article": "2026-12-04-kebbi-adc-secretary-supporters-defect-to-apc-01693a4a20.html",
+      "image": "news/images/2026-12-04-kebbi-adc-secretary-supporters-defect-to-apc-01693a4a20-source.jpg",
+      "bytes": 49662,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
+      "source_url": "https://punchng.com/kebbi-adc-secretary-supporters-defect-to-apc/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://punchng.com/wp-content/uploads/2026/06/Kebbi-map.webp"
     },
     {
-      "article": "2026-12-03-here-s-what-we-know-about-china-s-recent-test-of-a-space-weapon-c5f28566a5.html",
-      "image": "news/images/2026-12-03-here-s-what-we-know-about-china-s-recent-test-of-a-space-weapon-c5f28566a5-source.jpg",
-      "bytes": 73161,
+      "article": "2026-12-04-australian-grocery-giant-woolworths-misled-customers-with-fake-discounts-court-rules-93abc3455c.html",
+      "image": "news/images/2026-12-04-australian-grocery-giant-woolworths-misled-customers-with-fake-discounts-court-rules-93abc3455c-source.jpg",
+      "bytes": 73164,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "article": "2026-12-03-google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost-c4eff1ed53.html",
-      "image": "news/images/2026-12-03-google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost-c4eff1ed53-source.jpg",
-      "bytes": 52919,
+      "article": "2026-12-04-9-big-moments-from-jensen-huang-s-hearing-40e5d47006.html",
+      "image": "news/images/2026-12-04-9-big-moments-from-jensen-huang-s-hearing-40e5d47006-source.jpg",
+      "bytes": 121316,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
+      "source_url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "article": "2026-12-03-25-riverine-communities-pledge-support-for-ndp-candidate-79684b672f.html",
-      "image": "news/images/2026-12-03-25-riverine-communities-pledge-support-for-ndp-candidate-79684b672f-source.jpg",
-      "bytes": 30114,
+      "article": "2026-12-04-2027-group-urges-political-parties-to-embrace-mediation-warns-against-electoral-violence-6837ea34d0.html",
+      "image": "news/images/2026-12-04-2027-group-urges-political-parties-to-embrace-mediation-warns-against-electoral-violence-6837ea34d0-source.jpg",
+      "bytes": 48052,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/25-riverine-communities-pledge-support-for-ndp-candidate/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://punchng.com/wp-content/uploads/2026/06/IMG-20250320-WA0037-1024x630.webp"
+      "source_url": "https://punchng.com/2027-group-urges-political-parties-to-embrace-mediation-warns-against-electoral-violence/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/04004507/Group_1796341507.webp"
     }
   ],
   "openverse_photos": [],
