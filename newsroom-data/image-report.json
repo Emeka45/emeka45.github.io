@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-04T03:47:13.390035+00:00",
+  "finished_utc": "2026-12-05T11:23:23.240491+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,44 +7,44 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-04-nigerian-celebrities-speak-out-on-hardship-tinubu-and-the-2027-elections-within-nigeria-f2e67baf65.html",
-      "image": "news/images/2026-12-04-nigerian-celebrities-speak-out-on-hardship-tinubu-and-the-2027-elections-within-nigeria-f2e67baf65-source.jpg",
-      "bytes": 35861,
+      "article": "2026-12-05-unbelievable-jensen-huang-s-biggest-stumbles-at-the-senate-hearing-2e32bb23d8.html",
+      "image": "news/images/2026-12-05-unbelievable-jensen-huang-s-biggest-stumbles-at-the-senate-hearing-2e32bb23d8-source.jpg",
+      "bytes": 87680,
       "provider": "Original news source",
-      "source_url": "https://thereporter.com.ng/ndc-accuses-apc-marginalising-bayelsa-ahead-2027-elections",
-      "image_url": "https://dailytrust.com/wp-content/uploads/2026/04/ndc-logo-Nigeria-Democratic-Congress.jpeg"
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg"
     },
     {
-      "article": "2026-12-04-kebbi-adc-secretary-supporters-defect-to-apc-01693a4a20.html",
-      "image": "news/images/2026-12-04-kebbi-adc-secretary-supporters-defect-to-apc-01693a4a20-source.jpg",
-      "bytes": 49662,
+      "article": "2026-12-05-highway-tunnel-fire-in-china-kills-26-state-media-reports-cfd7ae489e.html",
+      "image": "news/images/2026-12-05-highway-tunnel-fire-in-china-kills-26-state-media-reports-cfd7ae489e-source.jpg",
+      "bytes": 101119,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/kebbi-adc-secretary-supporters-defect-to-apc/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://punchng.com/wp-content/uploads/2026/06/Kebbi-map.webp"
+      "source_url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg"
     },
     {
-      "article": "2026-12-04-australian-grocery-giant-woolworths-misled-customers-with-fake-discounts-court-rules-93abc3455c.html",
-      "image": "news/images/2026-12-04-australian-grocery-giant-woolworths-misled-customers-with-fake-discounts-court-rules-93abc3455c-source.jpg",
-      "bytes": 73164,
+      "article": "2026-12-05-five-killed-and-foreign-hostages-seized-in-militant-attack-on-pakistan-mine-fe08f485e0.html",
+      "image": "news/images/2026-12-05-five-killed-and-foreign-hostages-seized-in-militant-attack-on-pakistan-mine-fe08f485e0-source.jpg",
+      "bytes": 4332559,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     },
     {
-      "article": "2026-12-04-9-big-moments-from-jensen-huang-s-hearing-40e5d47006.html",
-      "image": "news/images/2026-12-04-9-big-moments-from-jensen-huang-s-hearing-40e5d47006-source.jpg",
-      "bytes": 121316,
+      "article": "2026-12-05-cuba-condemns-plane-dropping-leaflets-for-violation-of-its-airspace-a857a35909.html",
+      "image": "news/images/2026-12-05-cuba-condemns-plane-dropping-leaflets-for-violation-of-its-airspace-a857a35909-source.jpg",
+      "bytes": 33724,
       "provider": "Original news source",
-      "source_url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "source_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
     },
     {
-      "article": "2026-12-04-2027-group-urges-political-parties-to-embrace-mediation-warns-against-electoral-violence-6837ea34d0.html",
-      "image": "news/images/2026-12-04-2027-group-urges-political-parties-to-embrace-mediation-warns-against-electoral-violence-6837ea34d0-source.jpg",
-      "bytes": 48052,
+      "article": "2026-12-05-2027-obi-lacks-capacity-to-govern-nigeria-says-ex-bayelsa-lp-candidate-c03b01dbdd.html",
+      "image": "news/images/2026-12-05-2027-obi-lacks-capacity-to-govern-nigeria-says-ex-bayelsa-lp-candidate-c03b01dbdd-source.jpg",
+      "bytes": 44826,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/2027-group-urges-political-parties-to-embrace-mediation-warns-against-electoral-violence/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/04004507/Group_1796341507.webp"
+      "source_url": "https://punchng.com/2027-obi-lacks-capacity-to-govern-nigeria-says-ex-bayelsa-lp-candidate/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://punchng.com/wp-content/uploads/2026/06/A-former-President-of-the-Ijaw-Youths-Council-Worldwide-Udengs-Eradiri._1782671914-1200x630.webp"
     }
   ],
   "openverse_photos": [],

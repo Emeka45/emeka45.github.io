@@ -1,21 +1,21 @@
 {
-  "started_utc": "2026-12-04T03:46:53.755060+00:00",
-  "finished_utc": "2026-12-04T03:47:11.483008+00:00",
+  "started_utc": "2026-12-05T11:23:03.238319+00:00",
+  "finished_utc": "2026-12-05T11:23:21.981760+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
   "feed_failure_count": 0,
   "feed_failures": [],
   "total_items": 355,
-  "fresh_items": 334,
-  "corroborated_candidates": 5,
+  "fresh_items": 337,
+  "corroborated_candidates": 8,
   "published_count": 5,
   "published_titles": [
-    "9 big moments from Jensen Huang’s hearing",
-    "Nigerian Celebrities Speak Out on Hardship, Tinubu and the 2027 Elections - within nigeria",
-    "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-    "2027: Group urges political parties to embrace mediation, warns against electoral violence",
-    "Kebbi ADC secretary, supporters defect to APC"
+    "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+    "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+    "Highway tunnel fire in China kills 26, state media reports",
+    "2027: Obi lacks capacity to govern Nigeria, says ex-Bayelsa LP candidate"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
