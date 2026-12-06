@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-05T11:23:23.240491+00:00",
+  "finished_utc": "2026-12-06T11:14:37.986056+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,44 +7,44 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-05-unbelievable-jensen-huang-s-biggest-stumbles-at-the-senate-hearing-2e32bb23d8.html",
-      "image": "news/images/2026-12-05-unbelievable-jensen-huang-s-biggest-stumbles-at-the-senate-hearing-2e32bb23d8-source.jpg",
-      "bytes": 87680,
+      "article": "2026-12-06-why-are-cubans-scavenging-for-goods-on-a-beach-84df82223d.html",
+      "image": "news/images/2026-12-06-why-are-cubans-scavenging-for-goods-on-a-beach-84df82223d-source.jpg",
+      "bytes": 135602,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg"
+      "source_url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b773/live/34928b50-f038-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "article": "2026-12-05-highway-tunnel-fire-in-china-kills-26-state-media-reports-cfd7ae489e.html",
-      "image": "news/images/2026-12-05-highway-tunnel-fire-in-china-kills-26-state-media-reports-cfd7ae489e-source.jpg",
-      "bytes": 101119,
+      "article": "2026-12-06-watch-what-we-know-about-attack-on-pakistan-mine-5d142997d1.html",
+      "image": "news/images/2026-12-06-watch-what-we-know-about-attack-on-pakistan-mine-5d142997d1-source.jpg",
+      "bytes": 78329,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg"
+      "source_url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "article": "2026-12-05-five-killed-and-foreign-hostages-seized-in-militant-attack-on-pakistan-mine-fe08f485e0.html",
-      "image": "news/images/2026-12-05-five-killed-and-foreign-hostages-seized-in-militant-attack-on-pakistan-mine-fe08f485e0-source.jpg",
-      "bytes": 4332559,
+      "article": "2026-12-06-surfer-dies-in-shark-attack-in-eastern-australia-2b10c66016.html",
+      "image": "news/images/2026-12-06-surfer-dies-in-shark-attack-in-eastern-australia-2b10c66016-source.jpg",
+      "bytes": 76725,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+      "source_url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
     },
     {
-      "article": "2026-12-05-cuba-condemns-plane-dropping-leaflets-for-violation-of-its-airspace-a857a35909.html",
-      "image": "news/images/2026-12-05-cuba-condemns-plane-dropping-leaflets-for-violation-of-its-airspace-a857a35909-source.jpg",
-      "bytes": 33724,
+      "article": "2026-12-06-israel-kills-hamas-military-commander-in-gaza-50665df04a.html",
+      "image": "news/images/2026-12-06-israel-kills-hamas-military-commander-in-gaza-50665df04a-source.jpg",
+      "bytes": 59054,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
+      "source_url": "https://punchng.com/israel-kills-hamas-military-commander-in-gaza/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2025/07/27201705/AFP__20250727__67Z87Y8__v1__MidRes__IsraelPalestinianUsConflict-1200x630.jpg"
     },
     {
-      "article": "2026-12-05-2027-obi-lacks-capacity-to-govern-nigeria-says-ex-bayelsa-lp-candidate-c03b01dbdd.html",
-      "image": "news/images/2026-12-05-2027-obi-lacks-capacity-to-govern-nigeria-says-ex-bayelsa-lp-candidate-c03b01dbdd-source.jpg",
-      "bytes": 44826,
+      "article": "2026-12-06-crowds-gather-on-bondi-beach-to-mark-anniversary-of-mass-shooting-bb116570df.html",
+      "image": "news/images/2026-12-06-crowds-gather-on-bondi-beach-to-mark-anniversary-of-mass-shooting-bb116570df-source.jpg",
+      "bytes": 99979,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/2027-obi-lacks-capacity-to-govern-nigeria-says-ex-bayelsa-lp-candidate/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://punchng.com/wp-content/uploads/2026/06/A-former-President-of-the-Ijaw-Youths-Council-Worldwide-Udengs-Eradiri._1782671914-1200x630.webp"
+      "source_url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg"
     }
   ],
   "openverse_photos": [],

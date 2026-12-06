@@ -1,21 +1,21 @@
 {
-  "started_utc": "2026-12-05T11:23:03.238319+00:00",
-  "finished_utc": "2026-12-05T11:23:21.981760+00:00",
+  "started_utc": "2026-12-06T11:14:17.111250+00:00",
+  "finished_utc": "2026-12-06T11:14:36.721613+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
   "feed_failure_count": 0,
   "feed_failures": [],
   "total_items": 355,
-  "fresh_items": 337,
-  "corroborated_candidates": 8,
+  "fresh_items": 330,
+  "corroborated_candidates": 9,
   "published_count": 5,
   "published_titles": [
-    "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-    "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-    "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-    "Highway tunnel fire in China kills 26, state media reports",
-    "2027: Obi lacks capacity to govern Nigeria, says ex-Bayelsa LP candidate"
+    "Surfer dies in shark attack in eastern Australia",
+    "Watch: What we know about attack on Pakistan mine",
+    "Israel kills Hamas military commander in Gaza",
+    "Why are Cubans scavenging for goods on a beach?",
+    "Crowds gather on Bondi Beach to mark anniversary of mass shooting"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
