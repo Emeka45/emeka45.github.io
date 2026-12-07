@@ -1,6 +1,6 @@
 {
-  "started_utc": "2026-12-06T11:14:17.111250+00:00",
-  "finished_utc": "2026-12-06T11:14:36.721613+00:00",
+  "started_utc": "2026-12-07T12:27:13.446540+00:00",
+  "finished_utc": "2026-12-07T12:27:32.027817+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
@@ -8,14 +8,13 @@
   "feed_failures": [],
   "total_items": 355,
   "fresh_items": 330,
-  "corroborated_candidates": 9,
-  "published_count": 5,
+  "corroborated_candidates": 4,
+  "published_count": 4,
   "published_titles": [
-    "Surfer dies in shark attack in eastern Australia",
-    "Watch: What we know about attack on Pakistan mine",
-    "Israel kills Hamas military commander in Gaza",
-    "Why are Cubans scavenging for goods on a beach?",
-    "Crowds gather on Bondi Beach to mark anniversary of mass shooting"
+    "At least 30 killed in attacks in Nigeria's Plateau state, youth group says - Premier Christian News",
+    "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+    "K1 sparks online reactions with viral kolanut ritual video",
+    "Fire Emblem: Fortune’s Weave Free DLC Quietly Fixes Its Most Important Omission"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
