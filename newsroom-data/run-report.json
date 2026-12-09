@@ -1,21 +1,31 @@
 {
-  "started_utc": "2026-12-08T13:50:37.816706+00:00",
-  "finished_utc": "2026-12-08T13:51:07.868641+00:00",
+  "started_utc": "2026-12-09T15:47:56.210062+00:00",
+  "finished_utc": "2026-12-09T15:48:14.204719+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
-  "feed_success_count": 30,
-  "feed_failure_count": 0,
-  "feed_failures": [],
-  "total_items": 355,
-  "fresh_items": 331,
-  "corroborated_candidates": 6,
-  "published_count": 5,
+  "feed_success_count": 28,
+  "feed_failure_count": 2,
+  "feed_failures": [
+    {
+      "category": "Anime",
+      "url": "https://www.animenewsnetwork.com/all/rss.xml",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "category": "Anime",
+      "url": "https://www.animenewsnetwork.com/news/rss.xml",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "total_items": 315,
+  "fresh_items": 293,
+  "corroborated_candidates": 4,
+  "published_count": 4,
   "published_titles": [
-    "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-    "GTA 6 Patch Fixes Autosave Bug that Caused Players to Lose Hours of Progress",
-    "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-    "UK to ban social media for under-16s from May",
-    "Ethiopian athlete Frehiwot Gesese found killed at home"
+    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "Injustice 3 Leak Points to Big Fighting Game Reveal at The Game Awards",
+    "Chinda Resigns as Reps Minority Leader, Dumps PDP for APC",
+    "Scientists discover how to destroy nearly indestructible “forever chemicals”"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
