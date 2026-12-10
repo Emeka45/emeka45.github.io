@@ -1,31 +1,29 @@
 {
-  "started_utc": "2026-12-09T15:47:56.210062+00:00",
-  "finished_utc": "2026-12-09T15:48:14.204719+00:00",
+  "started_utc": "2026-12-10T17:32:21.262948+00:00",
+  "finished_utc": "2026-12-10T17:32:56.982398+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 28,
   "feed_failure_count": 2,
   "feed_failures": [
     {
-      "category": "Anime",
-      "url": "https://www.animenewsnetwork.com/all/rss.xml",
-      "error": "HTTP Error 403: Forbidden"
+      "category": "Religion & Faith",
+      "url": "https://nscia.com.ng/category/news/feed/",
+      "error": "The read operation timed out"
     },
     {
-      "category": "Anime",
-      "url": "https://www.animenewsnetwork.com/news/rss.xml",
-      "error": "HTTP Error 403: Forbidden"
+      "category": "Gaming",
+      "url": "https://www.polygon.com/rss/index.xml",
+      "error": "Remote end closed connection without response"
     }
   ],
-  "total_items": 315,
-  "fresh_items": 293,
-  "corroborated_candidates": 4,
-  "published_count": 4,
+  "total_items": 336,
+  "fresh_items": 317,
+  "corroborated_candidates": 2,
+  "published_count": 2,
   "published_titles": [
-    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-    "Injustice 3 Leak Points to Big Fighting Game Reveal at The Game Awards",
-    "Chinda Resigns as Reps Minority Leader, Dumps PDP for APC",
-    "Scientists discover how to destroy nearly indestructible “forever chemicals”"
+    "Colombian president says his helicopter was targeted in drone attack that killed woman",
+    "Vinyl in 2026: The state of an unlikely music-industry survivor"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
