@@ -1,29 +1,21 @@
 {
-  "started_utc": "2026-12-10T17:32:21.262948+00:00",
-  "finished_utc": "2026-12-10T17:32:56.982398+00:00",
+  "started_utc": "2026-12-11T18:54:03.538764+00:00",
+  "finished_utc": "2026-12-11T18:54:18.442743+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
-  "feed_success_count": 28,
-  "feed_failure_count": 2,
-  "feed_failures": [
-    {
-      "category": "Religion & Faith",
-      "url": "https://nscia.com.ng/category/news/feed/",
-      "error": "The read operation timed out"
-    },
-    {
-      "category": "Gaming",
-      "url": "https://www.polygon.com/rss/index.xml",
-      "error": "Remote end closed connection without response"
-    }
-  ],
-  "total_items": 336,
-  "fresh_items": 317,
-  "corroborated_candidates": 2,
-  "published_count": 2,
+  "feed_success_count": 30,
+  "feed_failure_count": 0,
+  "feed_failures": [],
+  "total_items": 355,
+  "fresh_items": 338,
+  "corroborated_candidates": 12,
+  "published_count": 5,
   "published_titles": [
-    "Colombian president says his helicopter was targeted in drone attack that killed woman",
-    "Vinyl in 2026: The state of an unlikely music-industry survivor"
+    "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+    "Canada has been quietly building its first ever foreign spy service, Carney says",
+    "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+    "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+    "Resident Evil director Shinji Mikami unveils his latest project and it's just one of three in the works at his new studio"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }

@@ -1,26 +1,50 @@
 {
-  "finished_utc": "2026-12-10T17:32:58.197315+00:00",
+  "finished_utc": "2026-12-11T18:54:22.526752+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
-  "missing_before_run": 2,
-  "attempted": 2,
+  "missing_before_run": 5,
+  "attempted": 5,
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-10-vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor-a8006b641b.html",
-      "image": "news/images/2026-12-10-vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor-a8006b641b-source.jpg",
-      "bytes": 98577,
+      "article": "2026-12-11-the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-for-520-an-amiibo-and-a-big--9de00e703e.html",
+      "image": "news/images/2026-12-11-the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-for-520-an-amiibo-and-a-big--9de00e703e-source.jpg",
+      "bytes": 977018,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_6145-1152x648.jpg"
+      "source_url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+      "image_url": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     },
     {
-      "article": "2026-12-10-colombian-president-says-his-helicopter-was-targeted-in-drone-attack-that-killed-woman-cb56e8a32f.html",
-      "image": "news/images/2026-12-10-colombian-president-says-his-helicopter-was-targeted-in-drone-attack-that-killed-woman-cb56e8a32f-source.jpg",
-      "bytes": 62840,
+      "article": "2026-12-11-resident-evil-director-shinji-mikami-unveils-his-latest-project-and-it-s-just-one-of-three-537e3827a4.html",
+      "image": "news/images/2026-12-11-resident-evil-director-shinji-mikami-unveils-his-latest-project-and-it-s-just-one-of-three-537e3827a4-source.jpg",
+      "bytes": 38562,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg"
+      "source_url": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
+      "image_url": "https://assetsio.gnwcdn.com/project-sanguis-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+    },
+    {
+      "article": "2026-12-11-punch-the-internet-famous-monkey-dies-aged-one-at-japanese-zoo-c2aca440f4.html",
+      "image": "news/images/2026-12-11-punch-the-internet-famous-monkey-dies-aged-one-at-japanese-zoo-c2aca440f4-source.jpg",
+      "bytes": 116813,
+      "provider": "Original news source",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "article": "2026-12-11-canada-has-been-quietly-building-its-first-ever-foreign-spy-service-carney-says-e55bc8986b.html",
+      "image": "news/images/2026-12-11-canada-has-been-quietly-building-its-first-ever-foreign-spy-service-carney-says-e55bc8986b-source.jpg",
+      "bytes": 59911,
+      "provider": "Original news source",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/127b/live/d3143f90-f4ba-11f1-adce-d13ac0b54061.jpg"
+    },
+    {
+      "article": "2026-12-11-buyer-of-princess-diana-s-5-8m-revenge-dress-revealed-02a7416af8.html",
+      "image": "news/images/2026-12-11-buyer-of-princess-diana-s-5-8m-revenge-dress-revealed-02a7416af8-source.jpg",
+      "bytes": 69950,
+      "provider": "Original news source",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/86c9/live/9b7fed60-f4e0-11f1-8195-9b194497d3ab.jpg"
     }
   ],
   "openverse_photos": [],
