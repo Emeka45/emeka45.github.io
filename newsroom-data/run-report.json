@@ -1,21 +1,21 @@
 {
-  "started_utc": "2026-12-11T18:54:03.538764+00:00",
-  "finished_utc": "2026-12-11T18:54:18.442743+00:00",
+  "started_utc": "2026-12-12T17:34:43.858119+00:00",
+  "finished_utc": "2026-12-12T17:35:02.980850+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
   "feed_failure_count": 0,
   "feed_failures": [],
   "total_items": 355,
-  "fresh_items": 338,
-  "corroborated_candidates": 12,
+  "fresh_items": 333,
+  "corroborated_candidates": 9,
   "published_count": 5,
   "published_titles": [
-    "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-    "Canada has been quietly building its first ever foreign spy service, Carney says",
-    "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
-    "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-    "Resident Evil director Shinji Mikami unveils his latest project and it's just one of three in the works at his new studio"
+    "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+    "Belgian government resigns after budget talks fail",
+    "2027: APC restricts Rainbow Coalition to presidential election, rejects state-level alliances",
+    "Injustice 3 is real and it's coming April 2027",
+    "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }

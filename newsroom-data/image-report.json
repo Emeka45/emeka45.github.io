@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-11T18:54:22.526752+00:00",
+  "finished_utc": "2026-12-12T17:35:04.803444+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,44 +7,44 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-11-the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-for-520-an-amiibo-and-a-big--9de00e703e.html",
-      "image": "news/images/2026-12-11-the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-for-520-an-amiibo-and-a-big--9de00e703e-source.jpg",
-      "bytes": 977018,
+      "article": "2026-12-12-resident-evil-veronica-gets-autumn-2027-release-date-at-the-game-awards-2026-bda09e0058.html",
+      "image": "news/images/2026-12-12-resident-evil-veronica-gets-autumn-2027-release-date-at-the-game-awards-2026-bda09e0058-source.jpg",
+      "bytes": 37603,
       "provider": "Original news source",
-      "source_url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
-      "image_url": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "source_url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
+      "image_url": "https://assetsio.gnwcdn.com/HZOn39fbgAAQgzZ.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     },
     {
-      "article": "2026-12-11-resident-evil-director-shinji-mikami-unveils-his-latest-project-and-it-s-just-one-of-three-537e3827a4.html",
-      "image": "news/images/2026-12-11-resident-evil-director-shinji-mikami-unveils-his-latest-project-and-it-s-just-one-of-three-537e3827a4-source.jpg",
-      "bytes": 38562,
+      "article": "2026-12-12-injustice-3-is-real-and-it-s-coming-april-2027-25c983b6fb.html",
+      "image": "news/images/2026-12-12-injustice-3-is-real-and-it-s-coming-april-2027-25c983b6fb-source.jpg",
+      "bytes": 42398,
       "provider": "Original news source",
-      "source_url": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
-      "image_url": "https://assetsio.gnwcdn.com/project-sanguis-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "source_url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
+      "image_url": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     },
     {
-      "article": "2026-12-11-punch-the-internet-famous-monkey-dies-aged-one-at-japanese-zoo-c2aca440f4.html",
-      "image": "news/images/2026-12-11-punch-the-internet-famous-monkey-dies-aged-one-at-japanese-zoo-c2aca440f4-source.jpg",
-      "bytes": 116813,
+      "article": "2026-12-12-eritrea-threatens-uk-with-reciprocal-measures-over-visa-ban-abaddcb5e0.html",
+      "image": "news/images/2026-12-12-eritrea-threatens-uk-with-reciprocal-measures-over-visa-ban-abaddcb5e0-source.jpg",
+      "bytes": 80043,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg"
     },
     {
-      "article": "2026-12-11-canada-has-been-quietly-building-its-first-ever-foreign-spy-service-carney-says-e55bc8986b.html",
-      "image": "news/images/2026-12-11-canada-has-been-quietly-building-its-first-ever-foreign-spy-service-carney-says-e55bc8986b-source.jpg",
-      "bytes": 59911,
+      "article": "2026-12-12-belgian-government-resigns-after-budget-talks-fail-1c30280073.html",
+      "image": "news/images/2026-12-12-belgian-government-resigns-after-budget-talks-fail-1c30280073-source.jpg",
+      "bytes": 43756,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/127b/live/d3143f90-f4ba-11f1-adce-d13ac0b54061.jpg"
+      "source_url": "https://punchng.com/belgian-government-resigns-after-budget-talks-fail/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/12180840/AFP__20261210__E24V23G__v1__MidRes__BelgiumPoliticsGovernmentParliament_1797095320-1200x630.webp"
     },
     {
-      "article": "2026-12-11-buyer-of-princess-diana-s-5-8m-revenge-dress-revealed-02a7416af8.html",
-      "image": "news/images/2026-12-11-buyer-of-princess-diana-s-5-8m-revenge-dress-revealed-02a7416af8-source.jpg",
-      "bytes": 69950,
+      "article": "2026-12-12-2027-apc-restricts-rainbow-coalition-to-presidential-election-rejects-state-level-alliance-67cc7ef8c6.html",
+      "image": "news/images/2026-12-12-2027-apc-restricts-rainbow-coalition-to-presidential-election-rejects-state-level-alliance-67cc7ef8c6-source.jpg",
+      "bytes": 19310,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/86c9/live/9b7fed60-f4e0-11f1-8195-9b194497d3ab.jpg"
+      "source_url": "https://punchng.com/2027-apc-restricts-rainbow-coalition-to-presidential-election-rejects-state-level-alliances/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/09/15004554/APC_1789429554-985x630.webp"
     }
   ],
   "openverse_photos": [],
