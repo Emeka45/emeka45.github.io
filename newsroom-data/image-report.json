@@ -1,50 +1,34 @@
 {
-  "finished_utc": "2026-12-12T17:35:04.803444+00:00",
+  "finished_utc": "2026-12-13T16:54:39.392271+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
-  "missing_before_run": 5,
-  "attempted": 5,
+  "missing_before_run": 3,
+  "attempted": 3,
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-12-resident-evil-veronica-gets-autumn-2027-release-date-at-the-game-awards-2026-bda09e0058.html",
-      "image": "news/images/2026-12-12-resident-evil-veronica-gets-autumn-2027-release-date-at-the-game-awards-2026-bda09e0058-source.jpg",
-      "bytes": 37603,
+      "article": "2026-12-13-sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027-cc30cd8c49.html",
+      "image": "news/images/2026-12-13-sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027-cc30cd8c49-source.jpg",
+      "bytes": 1029664,
       "provider": "Original news source",
-      "source_url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
-      "image_url": "https://assetsio.gnwcdn.com/HZOn39fbgAAQgzZ.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "source_url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-13-at-10.22.08-AM.png?quality=90&strip=all&crop=0%2C12.806946390384%2C100%2C74.386107219232&w=1200"
     },
     {
-      "article": "2026-12-12-injustice-3-is-real-and-it-s-coming-april-2027-25c983b6fb.html",
-      "image": "news/images/2026-12-12-injustice-3-is-real-and-it-s-coming-april-2027-25c983b6fb-source.jpg",
-      "bytes": 42398,
+      "article": "2026-12-13-eve-online-data-breach-compromises-real-names-connected-to-player-accounts-e096953866.html",
+      "image": "news/images/2026-12-13-eve-online-data-breach-compromises-real-names-connected-to-player-accounts-e096953866-source.jpg",
+      "bytes": 1974117,
       "provider": "Original news source",
-      "source_url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
-      "image_url": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "source_url": "https://www.polygon.com/eve-online-2026-data-breach/",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eve-oracle-navy-attack-battlecruiser-2.png?w=1600&h=900&fit=crop"
     },
     {
-      "article": "2026-12-12-eritrea-threatens-uk-with-reciprocal-measures-over-visa-ban-abaddcb5e0.html",
-      "image": "news/images/2026-12-12-eritrea-threatens-uk-with-reciprocal-measures-over-visa-ban-abaddcb5e0-source.jpg",
-      "bytes": 80043,
+      "article": "2026-12-13-death-of-oba-adetona-a-loss-to-the-ummah-9c7cdf2e81.html",
+      "image": "news/images/2026-12-13-death-of-oba-adetona-a-loss-to-the-ummah-9c7cdf2e81-source.jpg",
+      "bytes": 55908,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg"
-    },
-    {
-      "article": "2026-12-12-belgian-government-resigns-after-budget-talks-fail-1c30280073.html",
-      "image": "news/images/2026-12-12-belgian-government-resigns-after-budget-talks-fail-1c30280073-source.jpg",
-      "bytes": 43756,
-      "provider": "Original news source",
-      "source_url": "https://punchng.com/belgian-government-resigns-after-budget-talks-fail/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/12180840/AFP__20261210__E24V23G__v1__MidRes__BelgiumPoliticsGovernmentParliament_1797095320-1200x630.webp"
-    },
-    {
-      "article": "2026-12-12-2027-apc-restricts-rainbow-coalition-to-presidential-election-rejects-state-level-alliance-67cc7ef8c6.html",
-      "image": "news/images/2026-12-12-2027-apc-restricts-rainbow-coalition-to-presidential-election-rejects-state-level-alliance-67cc7ef8c6-source.jpg",
-      "bytes": 19310,
-      "provider": "Original news source",
-      "source_url": "https://punchng.com/2027-apc-restricts-rainbow-coalition-to-presidential-election-rejects-state-level-alliances/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/09/15004554/APC_1789429554-985x630.webp"
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+      "image_url": "https://www.sciencedaily.com/images/1920/mounjaro-weight-loss-pen-stomach-injection.webp"
     }
   ],
   "openverse_photos": [],
