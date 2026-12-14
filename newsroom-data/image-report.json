@@ -1,34 +1,50 @@
 {
-  "finished_utc": "2026-12-13T16:54:39.392271+00:00",
+  "finished_utc": "2026-12-14T18:16:56.100798+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
-  "missing_before_run": 3,
-  "attempted": 3,
+  "missing_before_run": 5,
+  "attempted": 5,
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-13-sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027-cc30cd8c49.html",
-      "image": "news/images/2026-12-13-sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027-cc30cd8c49-source.jpg",
-      "bytes": 1029664,
+      "article": "2026-12-14-trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement-c96429b46c.html",
+      "image": "news/images/2026-12-14-trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement-c96429b46c-source.jpg",
+      "bytes": 116390,
       "provider": "Original news source",
-      "source_url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-13-at-10.22.08-AM.png?quality=90&strip=all&crop=0%2C12.806946390384%2C100%2C74.386107219232&w=1200"
+      "source_url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-1152x648.jpg"
     },
     {
-      "article": "2026-12-13-eve-online-data-breach-compromises-real-names-connected-to-player-accounts-e096953866.html",
-      "image": "news/images/2026-12-13-eve-online-data-breach-compromises-real-names-connected-to-player-accounts-e096953866-source.jpg",
-      "bytes": 1974117,
+      "article": "2026-12-14-plateau-killings-dss-police-arrest-seven-suspects-recover-arms-7f686c2d39.html",
+      "image": "news/images/2026-12-14-plateau-killings-dss-police-arrest-seven-suspects-recover-arms-7f686c2d39-source.jpg",
+      "bytes": 38058,
       "provider": "Original news source",
-      "source_url": "https://www.polygon.com/eve-online-2026-data-breach/",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eve-oracle-navy-attack-battlecruiser-2.png?w=1600&h=900&fit=crop"
+      "source_url": "https://punchng.com/plateau-killings-dss-police-arrest-seven-suspects-recover-arms/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/09/25002023/Plateau-State-map_1790292023.webp"
     },
     {
-      "article": "2026-12-13-death-of-oba-adetona-a-loss-to-the-ummah-9c7cdf2e81.html",
-      "image": "news/images/2026-12-13-death-of-oba-adetona-a-loss-to-the-ummah-9c7cdf2e81-source.jpg",
-      "bytes": 55908,
+      "article": "2026-12-14-galatasaray-raise-fitness-concerns-over-osimhen-ahead-of-afcon-qualifiers-3e6caeb840.html",
+      "image": "news/images/2026-12-14-galatasaray-raise-fitness-concerns-over-osimhen-ahead-of-afcon-qualifiers-3e6caeb840-source.jpg",
+      "bytes": 37192,
       "provider": "Original news source",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-      "image_url": "https://www.sciencedaily.com/images/1920/mounjaro-weight-loss-pen-stomach-injection.webp"
+      "source_url": "https://thereporter.com.ng/galatasaray-raise-fitness-concerns-over-osimhen-ahead-of-afcon-qualifiers",
+      "image_url": "https://d1jcea4y7xhp7l.cloudfront.net/wp-content/uploads/2026/06/images-71.jpeg"
+    },
+    {
+      "article": "2026-12-14-china-earthquake-kills-61-as-rescuers-search-for-survivors-in-freezing-weather-e85ebf404a.html",
+      "image": "news/images/2026-12-14-china-earthquake-kills-61-as-rescuers-search-for-survivors-in-freezing-weather-e85ebf404a-source.jpg",
+      "bytes": 109102,
+      "provider": "Original news source",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg"
+    },
+    {
+      "article": "2026-12-14-at-least-13-killed-in-armed-attack-in-colombia-president-says-e6a929979f.html",
+      "image": "news/images/2026-12-14-at-least-13-killed-in-armed-attack-in-colombia-president-says-e6a929979f-source.jpg",
+      "bytes": 57377,
+      "provider": "Original news source",
+      "source_url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d1a0/live/f7707480-f7cb-11f1-a177-cdd300155b36.jpg"
     }
   ],
   "openverse_photos": [],

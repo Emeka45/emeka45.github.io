@@ -1,19 +1,21 @@
 {
-  "started_utc": "2026-12-13T16:54:22.169214+00:00",
-  "finished_utc": "2026-12-13T16:54:37.905645+00:00",
+  "started_utc": "2026-12-14T18:16:18.838870+00:00",
+  "finished_utc": "2026-12-14T18:16:52.501613+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
   "feed_failure_count": 0,
   "feed_failures": [],
   "total_items": 355,
-  "fresh_items": 328,
-  "corroborated_candidates": 3,
-  "published_count": 3,
+  "fresh_items": 332,
+  "corroborated_candidates": 6,
+  "published_count": 5,
   "published_titles": [
-    "Sega wants players to vote on what franchise to bring back in 2027",
-    "Eve Online Data Breach Compromises Real Names Connected To Player Accounts",
-    "DEATH OF OBA ADETONA: A LOSS TO THE UMMAH"
+    "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "At least 13 killed in armed attack in Colombia, president says",
+    "Galatasaray Raise Fitness Concerns Over Osimhen Ahead Of AFCON Qualifiers",
+    "Plateau killings: DSS, police arrest seven suspects, recover arms",
+    "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
