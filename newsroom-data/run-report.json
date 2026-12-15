@@ -1,6 +1,6 @@
 {
-  "started_utc": "2026-12-14T18:16:18.838870+00:00",
-  "finished_utc": "2026-12-14T18:16:52.501613+00:00",
+  "started_utc": "2026-12-15T22:27:05.520074+00:00",
+  "finished_utc": "2026-12-15T22:27:21.005547+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
@@ -8,14 +8,14 @@
   "feed_failures": [],
   "total_items": 355,
   "fresh_items": 332,
-  "corroborated_candidates": 6,
+  "corroborated_candidates": 9,
   "published_count": 5,
   "published_titles": [
-    "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-    "At least 13 killed in armed attack in Colombia, president says",
-    "Galatasaray Raise Fitness Concerns Over Osimhen Ahead Of AFCON Qualifiers",
-    "Plateau killings: DSS, police arrest seven suspects, recover arms",
-    "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement"
+    "Venezuela pardons more than 1,000 people detained over political protests",
+    "UN decries Haiti raids that killed nearly 300 people",
+    "The free Gemini Agent begins rolling out in Gemini app today",
+    "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+    "Google announces Lyria 4 music AI with more \"creative control\""
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
