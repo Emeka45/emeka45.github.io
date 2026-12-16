@@ -1,52 +1,11 @@
 {
-  "finished_utc": "2026-12-15T22:27:22.784312+00:00",
+  "finished_utc": "2026-12-16T13:52:22.605768+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
-  "missing_before_run": 5,
-  "attempted": 5,
+  "missing_before_run": 0,
+  "attempted": 0,
   "generated": [],
-  "source_photos": [
-    {
-      "article": "2026-12-15-venezuela-pardons-more-than-1-000-people-detained-over-political-protests-292e1b1fa5.html",
-      "image": "news/images/2026-12-15-venezuela-pardons-more-than-1-000-people-detained-over-political-protests-292e1b1fa5-source.jpg",
-      "bytes": 57754,
-      "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg"
-    },
-    {
-      "article": "2026-12-15-un-decries-haiti-raids-that-killed-nearly-300-people-61bc0f3715.html",
-      "image": "news/images/2026-12-15-un-decries-haiti-raids-that-killed-nearly-300-people-61bc0f3715-source.jpg",
-      "bytes": 142459,
-      "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f87c/live/f3e54fe0-f8a5-11f1-8663-919d455a81d5.jpg"
-    },
-    {
-      "article": "2026-12-15-the-free-gemini-agent-begins-rolling-out-in-gemini-app-today-968c34225b.html",
-      "image": "news/images/2026-12-15-the-free-gemini-agent-begins-rolling-out-in-gemini-app-today-968c34225b-source.jpg",
-      "bytes": 95470,
-      "provider": "Original news source",
-      "source_url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg"
-    },
-    {
-      "article": "2026-12-15-guardian-of-the-amazon-chief-raoni-metuktire-dies-aged-94-c8eeceb84a.html",
-      "image": "news/images/2026-12-15-guardian-of-the-amazon-chief-raoni-metuktire-dies-aged-94-c8eeceb84a-source.jpg",
-      "bytes": 57818,
-      "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/88a7/live/63a7a260-f83d-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "article": "2026-12-15-google-announces-lyria-4-music-ai-with-more-creative-control-999e844f5d.html",
-      "image": "news/images/2026-12-15-google-announces-lyria-4-music-ai-with-more-creative-control-999e844f5d-source.jpg",
-      "bytes": 59675,
-      "provider": "Original news source",
-      "source_url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
-    }
-  ],
+  "source_photos": [],
   "openverse_photos": [],
   "fallbacks": [],
   "failures": [],

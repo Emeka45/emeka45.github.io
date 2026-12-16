@@ -1,21 +1,15 @@
 {
-  "started_utc": "2026-12-15T22:27:05.520074+00:00",
-  "finished_utc": "2026-12-15T22:27:21.005547+00:00",
+  "started_utc": "2026-12-16T13:52:03.111652+00:00",
+  "finished_utc": "2026-12-16T13:52:22.401527+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
   "feed_failure_count": 0,
   "feed_failures": [],
   "total_items": 355,
-  "fresh_items": 332,
-  "corroborated_candidates": 9,
-  "published_count": 5,
-  "published_titles": [
-    "Venezuela pardons more than 1,000 people detained over political protests",
-    "UN decries Haiti raids that killed nearly 300 people",
-    "The free Gemini Agent begins rolling out in Gemini app today",
-    "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-    "Google announces Lyria 4 music AI with more \"creative control\""
-  ],
+  "fresh_items": 328,
+  "corroborated_candidates": 0,
+  "published_count": 0,
+  "published_titles": [],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
