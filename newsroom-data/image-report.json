@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-18T09:01:23.151163+00:00",
+  "finished_utc": "2026-12-19T08:49:06.055919+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,44 +7,44 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-18-sara-duterte-says-she-accepts-verdict-ousting-her-as-philippines-vice-president-bbe901376e.html",
-      "image": "news/images/2026-12-18-sara-duterte-says-she-accepts-verdict-ousting-her-as-philippines-vice-president-bbe901376e-source.jpg",
-      "bytes": 74553,
+      "article": "2026-12-19-vampire-survivors-new-time-waster-party-spinoff-is-free-until-sunday-797e846b60.html",
+      "image": "news/images/2026-12-19-vampire-survivors-new-time-waster-party-spinoff-is-free-until-sunday-797e846b60-source.jpg",
+      "bytes": 200062,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg"
+      "source_url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
     },
     {
-      "article": "2026-12-18-netflix-secures-exclusive-rights-to-2030-2034-men-s-world-cups-0b35414ac4.html",
-      "image": "news/images/2026-12-18-netflix-secures-exclusive-rights-to-2030-2034-men-s-world-cups-0b35414ac4-source.jpg",
-      "bytes": 118833,
+      "article": "2026-12-19-us-to-deport-somali-refugees-without-permanent-residency-34ed3c7cc2.html",
+      "image": "news/images/2026-12-19-us-to-deport-somali-refugees-without-permanent-residency-34ed3c7cc2-source.jpg",
+      "bytes": 84307,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/netflix-secures-exclusive-rights-to-2030-2034-mens-world-cups/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/03/25211747/AFP__20260324__A4JJ8NL__v2__MidRes__LosAngelesStopOfTheFifaWorldCup26TrophyTourByCoc-1200x630.jpg"
+      "source_url": "https://punchng.com/us-to-deport-somali-refugees-without-permanent-residency/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/01/12183036/AFP__20260112__92FB4KE__v1__Mockup__FilesSomaliaSomalilandIsraelUaeDiplomacy-1200x630.jpg"
     },
     {
-      "article": "2026-12-18-lg-announces-ai-sidekick-software-for-its-2027-monitors-749c317c6f.html",
-      "image": "news/images/2026-12-18-lg-announces-ai-sidekick-software-for-its-2027-monitors-749c317c6f-source.jpg",
-      "bytes": 112365,
+      "article": "2026-12-19-harvesters-church-speaks-on-pastor-bolaji-idowu-says-review-of-online-information-underway-0b333b4968.html",
+      "image": "news/images/2026-12-19-harvesters-church-speaks-on-pastor-bolaji-idowu-says-review-of-online-information-underway-0b333b4968-source.jpg",
+      "bytes": 235372,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg"
+      "source_url": "https://punchng.com/morning-recap-pastor-bolaji-faces-police-probe-how-dss-nia-tracked-sylva-to-uk-other-top-stories/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2025/05/16072831/Pastor-Bolaji-Idowu.jpg"
     },
     {
-      "article": "2026-12-18-fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary-c072ac0c3b.html",
-      "image": "news/images/2026-12-18-fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary-c072ac0c3b-source.jpg",
-      "bytes": 79038,
+      "article": "2026-12-19-chinese-premiere-of-dune-part-three-cancelled-7935cf6fba.html",
+      "image": "news/images/2026-12-19-chinese-premiere-of-dune-part-three-cancelled-7935cf6fba-source.jpg",
+      "bytes": 67751,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
     },
     {
-      "article": "2026-12-18-board-of-peace-and-cairo-sign-deal-to-train-new-gaza-police-force-in-egypt-18647c240e.html",
-      "image": "news/images/2026-12-18-board-of-peace-and-cairo-sign-deal-to-train-new-gaza-police-force-in-egypt-18647c240e-source.jpg",
-      "bytes": 126275,
+      "article": "2026-12-19-007-first-light-is-getting-a-sequel-248bc812e6.html",
+      "image": "news/images/2026-12-19-007-first-light-is-getting-a-sequel-248bc812e6-source.jpg",
+      "bytes": 89275,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg"
+      "source_url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
     }
   ],
   "openverse_photos": [],

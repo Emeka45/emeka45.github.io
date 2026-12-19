@@ -1,21 +1,21 @@
 {
-  "started_utc": "2026-12-18T09:01:01.864647+00:00",
-  "finished_utc": "2026-12-18T09:01:21.948112+00:00",
+  "started_utc": "2026-12-19T08:48:42.117003+00:00",
+  "finished_utc": "2026-12-19T08:49:04.232194+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
   "feed_failure_count": 0,
   "feed_failures": [],
   "total_items": 355,
-  "fresh_items": 336,
+  "fresh_items": 334,
   "corroborated_candidates": 5,
   "published_count": 5,
   "published_titles": [
-    "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-    "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
-    "FDA approves unproven blood test for multiple cancers; experts wary",
-    "Netflix secures exclusive rights to 2030, 2034 men’s World Cups",
-    "LG announces \"AI sidekick\" software for its 2027 monitors"
+    "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+    "Chinese premiere of Dune: Part Three cancelled",
+    "US to deport Somali refugees without permanent residency",
+    "007 First Light is getting a sequel",
+    "Harvesters Church Speaks on Pastor Bolaji Idowu, Says Review of Online Information Underway - Opinion Nigeria"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
