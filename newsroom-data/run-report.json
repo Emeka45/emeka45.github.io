@@ -1,17 +1,27 @@
 {
-  "started_utc": "2026-12-21T09:56:33.875225+00:00",
-  "finished_utc": "2026-12-21T09:56:54.384728+00:00",
+  "started_utc": "2026-12-22T09:44:14.640774+00:00",
+  "finished_utc": "2026-12-22T09:44:48.828528+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
-  "feed_success_count": 30,
-  "feed_failure_count": 0,
-  "feed_failures": [],
-  "total_items": 355,
-  "fresh_items": 330,
-  "corroborated_candidates": 1,
-  "published_count": 1,
+  "feed_success_count": 29,
+  "feed_failure_count": 1,
+  "feed_failures": [
+    {
+      "category": "Religion & Faith",
+      "url": "https://nscia.com.ng/category/news/feed/",
+      "error": "The read operation timed out"
+    }
+  ],
+  "total_items": 346,
+  "fresh_items": 327,
+  "corroborated_candidates": 6,
+  "published_count": 5,
   "published_titles": [
-    "Craze Clown reacts to allegations against his pastor, Bolaji - PM News Nigeria"
+    "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+    "We may have spotted a cluster of the Universe's first stars",
+    "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+    "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+    "China threatens countermeasures over new US chip restrictions"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }

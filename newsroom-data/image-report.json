@@ -1,22 +1,53 @@
 {
-  "finished_utc": "2026-12-21T09:56:56.579139+00:00",
+  "finished_utc": "2026-12-22T09:44:50.650917+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
-  "missing_before_run": 1,
-  "attempted": 1,
+  "missing_before_run": 5,
+  "attempted": 5,
   "generated": [],
-  "source_photos": [],
-  "openverse_photos": [
+  "source_photos": [
     {
-      "article": "2026-12-21-craze-clown-reacts-to-allegations-against-his-pastor-bolaji-pm-news-nigeria-a26b1d2667.html",
-      "image": "news/images/2026-12-21-craze-clown-reacts-to-allegations-against-his-pastor-bolaji-pm-news-nigeria-a26b1d2667.jpg",
-      "bytes": 87157,
-      "provider": "Openverse",
-      "creator": "Lisandro M. Enrique",
-      "license": "by-nc-nd",
-      "source_url": "https://www.flickr.com/photos/79614249@N00/40809333932"
+      "article": "2026-12-22-we-may-have-spotted-a-cluster-of-the-universe-s-first-stars-4810fe7c60.html",
+      "image": "news/images/2026-12-22-we-may-have-spotted-a-cluster-of-the-universe-s-first-stars-4810fe7c60-source.jpg",
+      "bytes": 101087,
+      "provider": "Original news source",
+      "source_url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg"
+    },
+    {
+      "article": "2026-12-22-the-final-images-from-nasa-s-mars-odyssey-orbiter-include-the-crater-curiosity-explored-e7221c91ee.html",
+      "image": "news/images/2026-12-22-the-final-images-from-nasa-s-mars-odyssey-orbiter-include-the-crater-curiosity-explored-e7221c91ee-source.jpg",
+      "bytes": 111042,
+      "provider": "Original news source",
+      "source_url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+    },
+    {
+      "article": "2026-12-22-spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time-c04eb761a7.html",
+      "image": "news/images/2026-12-22-spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time-c04eb761a7-source.jpg",
+      "bytes": 37476,
+      "provider": "Original news source",
+      "source_url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "article": "2026-12-22-five-children-among-19-dead-after-flash-flood-engulfs-ecuadorean-coastal-town-21c8407882.html",
+      "image": "news/images/2026-12-22-five-children-among-19-dead-after-flash-flood-engulfs-ecuadorean-coastal-town-21c8407882-source.jpg",
+      "bytes": 238488,
+      "provider": "Original news source",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg"
+    },
+    {
+      "article": "2026-12-22-china-threatens-countermeasures-over-new-us-chip-restrictions-24f2f6fc3d.html",
+      "image": "news/images/2026-12-22-china-threatens-countermeasures-over-new-us-chip-restrictions-24f2f6fc3d-source.jpg",
+      "bytes": 96664,
+      "provider": "Original news source",
+      "source_url": "https://punchng.com/china-threatens-countermeasures-over-new-us-chip-restrictions/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2025/04/17142217/AFP__20250417__42LH27U__v1__Preview__ChinaUsTradeTariff-1200x630.jpg"
     }
   ],
+  "openverse_photos": [],
   "fallbacks": [],
   "failures": [],
   "remaining_missing_after_run": 0
