@@ -1,27 +1,19 @@
 {
-  "started_utc": "2026-12-22T09:44:14.640774+00:00",
-  "finished_utc": "2026-12-22T09:44:48.828528+00:00",
+  "started_utc": "2026-12-23T09:24:49.667946+00:00",
+  "finished_utc": "2026-12-23T09:25:07.391698+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
-  "feed_success_count": 29,
-  "feed_failure_count": 1,
-  "feed_failures": [
-    {
-      "category": "Religion & Faith",
-      "url": "https://nscia.com.ng/category/news/feed/",
-      "error": "The read operation timed out"
-    }
-  ],
-  "total_items": 346,
-  "fresh_items": 327,
-  "corroborated_candidates": 6,
-  "published_count": 5,
+  "feed_success_count": 30,
+  "feed_failure_count": 0,
+  "feed_failures": [],
+  "total_items": 355,
+  "fresh_items": 334,
+  "corroborated_candidates": 3,
+  "published_count": 3,
   "published_titles": [
-    "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-    "We may have spotted a cluster of the Universe's first stars",
-    "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-    "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-    "China threatens countermeasures over new US chip restrictions"
+    "Live-action Legend of Zelda gets first trailer",
+    "FTC sues Roblox for allegedly misleading parents about child safety",
+    "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
