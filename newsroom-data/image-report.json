@@ -1,34 +1,50 @@
 {
-  "finished_utc": "2026-12-23T09:25:08.304650+00:00",
+  "finished_utc": "2026-12-24T09:42:04.469829+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
-  "missing_before_run": 3,
-  "attempted": 3,
+  "missing_before_run": 5,
+  "attempted": 5,
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-23-spacex-scores-its-first-double-catch-of-starship-in-elon-musk-s-drive-for-full-rocket-reus-6877da3d77.html",
-      "image": "news/images/2026-12-23-spacex-scores-its-first-double-catch-of-starship-in-elon-musk-s-drive-for-full-rocket-reus-6877da3d77-source.jpg",
-      "bytes": 36229,
+      "article": "2026-12-24-singapore-bus-driver-shot-dead-by-police-after-dramatic-expressway-chase-8bd4e128d4.html",
+      "image": "news/images/2026-12-24-singapore-bus-driver-shot-dead-by-police-after-dramatic-expressway-chase-8bd4e128d4-source.jpg",
+      "bytes": 158754,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg"
     },
     {
-      "article": "2026-12-23-live-action-legend-of-zelda-gets-first-trailer-da680f0df2.html",
-      "image": "news/images/2026-12-23-live-action-legend-of-zelda-gets-first-trailer-da680f0df2-source.jpg",
-      "bytes": 130790,
+      "article": "2026-12-24-severe-weather-sweeps-across-us-on-busiest-travel-day-before-christmas-263ea7af9b.html",
+      "image": "news/images/2026-12-24-severe-weather-sweeps-across-us-on-busiest-travel-day-before-christmas-263ea7af9b-source.jpg",
+      "bytes": 85846,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg"
     },
     {
-      "article": "2026-12-23-ftc-sues-roblox-for-allegedly-misleading-parents-about-child-safety-38c5f66a5a.html",
-      "image": "news/images/2026-12-23-ftc-sues-roblox-for-allegedly-misleading-parents-about-child-safety-38c5f66a5a-source.jpg",
-      "bytes": 33719,
+      "article": "2026-12-24-platinumgames-suspends-mia-superhero-game-project-g-g-after-a-fundamental-rethink-about-ho-2d35d366aa.html",
+      "image": "news/images/2026-12-24-platinumgames-suspends-mia-superhero-game-project-g-g-after-a-fundamental-rethink-about-ho-2d35d366aa-source.jpg",
+      "bytes": 112142,
       "provider": "Original news source",
-      "source_url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "source_url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+      "image_url": "https://assetsio.gnwcdn.com/platinum-games-reveals-futuristic-crime-fighting-action-game-astral-chain-1550100244695.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+    },
+    {
+      "article": "2026-12-24-in-memoriam-clint-eastwood-f013989190.html",
+      "image": "news/images/2026-12-24-in-memoriam-clint-eastwood-f013989190-source.jpg",
+      "bytes": 71316,
+      "provider": "Original news source",
+      "source_url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg"
+    },
+    {
+      "article": "2026-12-24-facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine-31950b27de.html",
+      "image": "news/images/2026-12-24-facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine-31950b27de-source.jpg",
+      "bytes": 112490,
+      "provider": "Original news source",
+      "source_url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg"
     }
   ],
   "openverse_photos": [],
