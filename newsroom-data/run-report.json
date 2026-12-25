@@ -1,21 +1,32 @@
 {
-  "started_utc": "2026-12-24T09:41:43.981013+00:00",
-  "finished_utc": "2026-12-24T09:42:03.143793+00:00",
+  "started_utc": "2026-12-25T09:43:45.956498+00:00",
+  "finished_utc": "2026-12-25T09:44:13.626157+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
-  "feed_success_count": 30,
-  "feed_failure_count": 0,
-  "feed_failures": [],
-  "total_items": 355,
-  "fresh_items": 333,
-  "corroborated_candidates": 8,
+  "feed_success_count": 28,
+  "feed_failure_count": 2,
+  "feed_failures": [
+    {
+      "category": "Religion & Faith",
+      "url": "https://news.google.com/rss/search?q=Nigeria+Christianity+church+faith+when:7d&hl=en-NG&gl=NG&ceid=NG:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "category": "Entertainment & Lifestyle",
+      "url": "https://news.google.com/rss/search?q=Nigeria+entertainment+celebrity+music+when:7d&hl=en-NG&gl=NG&ceid=NG:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "total_items": 315,
+  "fresh_items": 288,
+  "corroborated_candidates": 5,
   "published_count": 5,
   "published_titles": [
-    "In Memoriam: Clint Eastwood",
-    "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-    "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-    "Singapore bus driver shot dead by police after dramatic expressway chase",
-    "Severe weather sweeps across US on busiest travel day before Christmas"
+    "Australian mainland set for first white Christmas in 20 years",
+    "Russia, Ukraine say Christmas truce holds despite violations",
+    "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+    "Meta ordered to stop selling smart glasses in the Netherlands",
+    "Ars Technica's top video games of 2026"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }

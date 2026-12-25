@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-24T09:42:04.469829+00:00",
+  "finished_utc": "2026-12-25T09:44:16.046044+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,44 +7,44 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-24-singapore-bus-driver-shot-dead-by-police-after-dramatic-expressway-chase-8bd4e128d4.html",
-      "image": "news/images/2026-12-24-singapore-bus-driver-shot-dead-by-police-after-dramatic-expressway-chase-8bd4e128d4-source.jpg",
-      "bytes": 158754,
+      "article": "2026-12-25-russia-ukraine-say-christmas-truce-holds-despite-violations-ce9b337167.html",
+      "image": "news/images/2026-12-25-russia-ukraine-say-christmas-truce-holds-despite-violations-ce9b337167-source.jpg",
+      "bytes": 206106,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg"
+      "source_url": "https://punchng.com/russia-ukraine-say-christmas-truce-holds-despite-violations/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/25085834/AFP__20261224__E3CX7WF__v1__MidRes__UkraineRussiaWarCeasefireChristmas_1798185514-1200x630.webp"
     },
     {
-      "article": "2026-12-24-severe-weather-sweeps-across-us-on-busiest-travel-day-before-christmas-263ea7af9b.html",
-      "image": "news/images/2026-12-24-severe-weather-sweeps-across-us-on-busiest-travel-day-before-christmas-263ea7af9b-source.jpg",
-      "bytes": 85846,
+      "article": "2026-12-25-meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands-2ab233674f.html",
+      "image": "news/images/2026-12-25-meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands-2ab233674f-source.jpg",
+      "bytes": 74003,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg"
+      "source_url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "article": "2026-12-24-platinumgames-suspends-mia-superhero-game-project-g-g-after-a-fundamental-rethink-about-ho-2d35d366aa.html",
-      "image": "news/images/2026-12-24-platinumgames-suspends-mia-superhero-game-project-g-g-after-a-fundamental-rethink-about-ho-2d35d366aa-source.jpg",
-      "bytes": 112142,
+      "article": "2026-12-25-australian-mainland-set-for-first-white-christmas-in-20-years-67f39e843a.html",
+      "image": "news/images/2026-12-25-australian-mainland-set-for-first-white-christmas-in-20-years-67f39e843a-source.jpg",
+      "bytes": 718677,
       "provider": "Original news source",
-      "source_url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-      "image_url": "https://assetsio.gnwcdn.com/platinum-games-reveals-futuristic-crime-fighting-action-game-astral-chain-1550100244695.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "source_url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png"
     },
     {
-      "article": "2026-12-24-in-memoriam-clint-eastwood-f013989190.html",
-      "image": "news/images/2026-12-24-in-memoriam-clint-eastwood-f013989190-source.jpg",
-      "bytes": 71316,
+      "article": "2026-12-25-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump-a73a5b5a1b.html",
+      "image": "news/images/2026-12-25-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump-a73a5b5a1b-source.jpg",
+      "bytes": 72567,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "article": "2026-12-24-facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine-31950b27de.html",
-      "image": "news/images/2026-12-24-facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine-31950b27de-source.jpg",
-      "bytes": 112490,
+      "article": "2026-12-25-ars-technica-s-top-video-games-of-2026-f43a57e263.html",
+      "image": "news/images/2026-12-25-ars-technica-s-top-video-games-of-2026-f43a57e263-source.jpg",
+      "bytes": 175492,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg"
+      "source_url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg"
     }
   ],
   "openverse_photos": [],
