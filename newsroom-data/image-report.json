@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-25T09:44:16.046044+00:00",
+  "finished_utc": "2026-12-26T09:17:24.408296+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,44 +7,44 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-25-russia-ukraine-say-christmas-truce-holds-despite-violations-ce9b337167.html",
-      "image": "news/images/2026-12-25-russia-ukraine-say-christmas-truce-holds-despite-violations-ce9b337167-source.jpg",
-      "bytes": 206106,
+      "article": "2026-12-26-dr-congo-floods-kill-at-least-115-in-kinshasa-2f283e502f.html",
+      "image": "news/images/2026-12-26-dr-congo-floods-kill-at-least-115-in-kinshasa-2f283e502f-source.jpg",
+      "bytes": 102180,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/russia-ukraine-say-christmas-truce-holds-despite-violations/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/25085834/AFP__20261224__E3CX7WF__v1__MidRes__UkraineRussiaWarCeasefireChristmas_1798185514-1200x630.webp"
+      "source_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "article": "2026-12-25-meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands-2ab233674f.html",
-      "image": "news/images/2026-12-25-meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands-2ab233674f-source.jpg",
-      "bytes": 74003,
+      "article": "2026-12-26-christmas-day-fire-kills-14-injures-eight-at-brazilian-retirement-home-8e0e4b7af6.html",
+      "image": "news/images/2026-12-26-christmas-day-fire-kills-14-injures-eight-at-brazilian-retirement-home-8e0e4b7af6-source.jpg",
+      "bytes": 35913,
       "provider": "Original news source",
-      "source_url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "source_url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "image_url": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fe73ea6f8f504660ac09ca8c0598a3f0"
     },
     {
-      "article": "2026-12-25-australian-mainland-set-for-first-white-christmas-in-20-years-67f39e843a.html",
-      "image": "news/images/2026-12-25-australian-mainland-set-for-first-white-christmas-in-20-years-67f39e843a-source.jpg",
-      "bytes": 718677,
+      "article": "2026-12-26-chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war-8ddd18359d.html",
+      "image": "news/images/2026-12-26-chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war-8ddd18359d-source.jpg",
+      "bytes": 213269,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png"
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg"
     },
     {
-      "article": "2026-12-25-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump-a73a5b5a1b.html",
-      "image": "news/images/2026-12-25-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump-a73a5b5a1b-source.jpg",
-      "bytes": 72567,
+      "article": "2026-12-26-boko-haram-kills-56-chad-soldiers-near-niger-border-army-says-90232a1625.html",
+      "image": "news/images/2026-12-26-boko-haram-kills-56-chad-soldiers-near-niger-border-army-says-90232a1625-source.jpg",
+      "bytes": 203375,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
     },
     {
-      "article": "2026-12-25-ars-technica-s-top-video-games-of-2026-f43a57e263.html",
-      "image": "news/images/2026-12-25-ars-technica-s-top-video-games-of-2026-f43a57e263-source.jpg",
-      "bytes": 175492,
+      "article": "2026-12-26-australia-s-sydney-shivers-through-coldest-christmas-in-years-735550c4f3.html",
+      "image": "news/images/2026-12-26-australia-s-sydney-shivers-through-coldest-christmas-in-years-735550c4f3-source.jpg",
+      "bytes": 57540,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg"
+      "source_url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "image_url": "https://i.guim.co.uk/img/media/2a5b530e1ef6edcf89621df8890370ba99abb30f/250_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b0f3276bf44a0a23d2525648620a840e"
     }
   ],
   "openverse_photos": [],

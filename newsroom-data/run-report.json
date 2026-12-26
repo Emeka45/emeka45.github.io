@@ -1,32 +1,21 @@
 {
-  "started_utc": "2026-12-25T09:43:45.956498+00:00",
-  "finished_utc": "2026-12-25T09:44:13.626157+00:00",
+  "started_utc": "2026-12-26T09:17:01.484877+00:00",
+  "finished_utc": "2026-12-26T09:17:22.491847+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
-  "feed_success_count": 28,
-  "feed_failure_count": 2,
-  "feed_failures": [
-    {
-      "category": "Religion & Faith",
-      "url": "https://news.google.com/rss/search?q=Nigeria+Christianity+church+faith+when:7d&hl=en-NG&gl=NG&ceid=NG:en",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "category": "Entertainment & Lifestyle",
-      "url": "https://news.google.com/rss/search?q=Nigeria+entertainment+celebrity+music+when:7d&hl=en-NG&gl=NG&ceid=NG:en",
-      "error": "HTTP Error 503: Service Unavailable"
-    }
-  ],
-  "total_items": 315,
-  "fresh_items": 288,
-  "corroborated_candidates": 5,
+  "feed_success_count": 30,
+  "feed_failure_count": 0,
+  "feed_failures": [],
+  "total_items": 355,
+  "fresh_items": 324,
+  "corroborated_candidates": 10,
   "published_count": 5,
   "published_titles": [
-    "Australian mainland set for first white Christmas in 20 years",
-    "Russia, Ukraine say Christmas truce holds despite violations",
-    "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
-    "Meta ordered to stop selling smart glasses in the Netherlands",
-    "Ars Technica's top video games of 2026"
+    "Christmas Day fire kills 14, injures eight at Brazilian retirement home",
+    "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+    "DR Congo floods kill at least 115 in Kinshasa",
+    "Australia's Sydney shivers through coldest Christmas in years"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
