@@ -1,15 +1,20 @@
 {
-  "started_utc": "2026-12-27T09:41:34.814135+00:00",
-  "finished_utc": "2026-12-27T09:41:45.757334+00:00",
+  "started_utc": "2026-12-28T10:41:07.331411+00:00",
+  "finished_utc": "2026-12-28T10:41:23.976728+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
-  "feed_success_count": 23,
-  "feed_failure_count": 7,
+  "feed_success_count": 22,
+  "feed_failure_count": 8,
   "feed_failures": [
     {
       "category": "Nigeria Politics",
       "url": "https://thereporter.com.ng/rss/category/politics",
       "error": "mismatched tag: line 93, column 2"
+    },
+    {
+      "category": "Religion & Faith",
+      "url": "https://news.google.com/rss/search?q=Nigeria+Christianity+church+faith+when:7d&hl=en-NG&gl=NG&ceid=NG:en",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "category": "Education",
@@ -42,16 +47,16 @@
       "error": "mismatched tag: line 93, column 2"
     }
   ],
-  "total_items": 259,
-  "fresh_items": 241,
-  "corroborated_candidates": 5,
+  "total_items": 239,
+  "fresh_items": 222,
+  "corroborated_candidates": 6,
   "published_count": 5,
   "published_titles": [
-    "El Niño–linked flooding, landslides kill 17 in Ecuador",
-    "Nine women die in stampede at French rapper’s Cameroon concert",
-    "Wretched US weather prompts holiday travel chaos",
-    "Bangladesh prosecutor vows to arrest ex-PM Hasina on return from exile",
-    "The best tech of 2026 wasn't the stuff companies wanted me to buy"
+    "US forces struck Cuba’s military facilities, says Trump",
+    "Student-backed chemistry professor Radomir Saicic wins Serbia presidential vote",
+    "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "Astronauts to take second spacewalk to replace ISS cooling pump",
+    "Record Himalayan snow and rain raises threat of avalanches and landslides"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
