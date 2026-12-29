@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-28T10:41:25.306380+00:00",
+  "finished_utc": "2026-12-29T10:18:07.823340+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,44 +7,44 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-28-us-forces-struck-cuba-s-military-facilities-says-trump-33898e1a02.html",
-      "image": "news/images/2026-12-28-us-forces-struck-cuba-s-military-facilities-says-trump-33898e1a02-source.jpg",
-      "bytes": 32198,
+      "article": "2026-12-29-us-may-go-all-the-way-says-trump-as-world-leaders-condemn-strikes-on-cuba-3ce3634164.html",
+      "image": "news/images/2026-12-29-us-may-go-all-the-way-says-trump-as-world-leaders-condemn-strikes-on-cuba-3ce3634164-source.jpg",
+      "bytes": 85284,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/us-forces-struck-cubas-military-facilities-says-trump/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/22202744/AFP__20261221__2311077043__v1__MidRes__PresidentTrumpMakesAnnouncementOnTrumpAccount_1797967664-1200x630.webp"
+      "source_url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "image_url": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/317_0_3402_2721/master/3402.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9cc0ebb9662bc34ce322179728640e04"
     },
     {
-      "article": "2026-12-28-student-backed-chemistry-professor-radomir-saicic-wins-serbia-presidential-vote-f3029b8108.html",
-      "image": "news/images/2026-12-28-student-backed-chemistry-professor-radomir-saicic-wins-serbia-presidential-vote-f3029b8108-source.jpg",
-      "bytes": 71546,
+      "article": "2026-12-29-owerri-plane-crash-nema-confirms-recovery-of-four-bodies-rescue-of-one-survivor-e1159e3bd5.html",
+      "image": "news/images/2026-12-29-owerri-plane-crash-nema-confirms-recovery-of-four-bodies-rescue-of-one-survivor-e1159e3bd5-source.jpg",
+      "bytes": 43836,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/student-backed-chemistry-professor-radomir-saicic-wins-serbia-presidential-vote/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/28090606/AFP__20261227__E3GL2GM__v1__MidRes__SerbiaPoliticsElection_1798445166-1200x630.webp"
+      "source_url": "https://punchng.com/owerri-plane-crash-nema-confirms-recovery-of-four-bodies-rescue-of-one-survivor/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/29110200/WhatsApp-Image-2026-12-29-at-10.29.16-AM_1798538520-1200x630.webp"
     },
     {
-      "article": "2026-12-28-record-himalayan-snow-and-rain-raises-threat-of-avalanches-and-landslides-2abb1d0681.html",
-      "image": "news/images/2026-12-28-record-himalayan-snow-and-rain-raises-threat-of-avalanches-and-landslides-2abb1d0681-source.jpg",
-      "bytes": 137944,
+      "article": "2026-12-29-funeral-held-for-hezbollah-commander-killed-in-israeli-strike-26a506ea80.html",
+      "image": "news/images/2026-12-29-funeral-held-for-hezbollah-commander-killed-in-israeli-strike-26a506ea80-source.jpg",
+      "bytes": 130054,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
     },
     {
-      "article": "2026-12-28-organisers-detained-after-21-die-at-tiakola-concert-crush-in-cameroon-99f19492a1.html",
-      "image": "news/images/2026-12-28-organisers-detained-after-21-die-at-tiakola-concert-crush-in-cameroon-99f19492a1-source.jpg",
-      "bytes": 87152,
+      "article": "2026-12-29-davido-adekunle-gold-others-lead-top-12-nigerian-events-in-2026-7c024ff4ed.html",
+      "image": "news/images/2026-12-29-davido-adekunle-gold-others-lead-top-12-nigerian-events-in-2026-7c024ff4ed-source.jpg",
+      "bytes": 23324,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg"
+      "source_url": "https://punchng.com/davido-adekunle-gold-others-lead-top-12-nigerian-events-in-2026/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/23093653/afc032e2-bdaf-4151-a99d-eed65ba458a1_1798015013.webp"
     },
     {
-      "article": "2026-12-28-astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump-6c3935ec97.html",
-      "image": "news/images/2026-12-28-astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump-6c3935ec97-source.jpg",
-      "bytes": 79683,
+      "article": "2026-12-29-2026-was-the-year-that-ai-changed-security-forever-79117f378a.html",
+      "image": "news/images/2026-12-29-2026-was-the-year-that-ai-changed-security-forever-79117f378a-source.jpg",
+      "bytes": 179306,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
+      "source_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
     }
   ],
   "openverse_photos": [],
