@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-29T10:18:07.823340+00:00",
+  "finished_utc": "2026-12-30T10:09:24.794717+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,44 +7,44 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-29-us-may-go-all-the-way-says-trump-as-world-leaders-condemn-strikes-on-cuba-3ce3634164.html",
-      "image": "news/images/2026-12-29-us-may-go-all-the-way-says-trump-as-world-leaders-condemn-strikes-on-cuba-3ce3634164-source.jpg",
-      "bytes": 85284,
+      "article": "2026-12-30-trump-claims-us-cuba-hold-extremely-good-talks-after-airstrikes-04424897e2.html",
+      "image": "news/images/2026-12-30-trump-claims-us-cuba-hold-extremely-good-talks-after-airstrikes-04424897e2-source.jpg",
+      "bytes": 32198,
       "provider": "Original news source",
-      "source_url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "image_url": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/317_0_3402_2721/master/3402.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9cc0ebb9662bc34ce322179728640e04"
+      "source_url": "https://punchng.com/trump-claims-us-cuba-hold-extremely-good-talks-after-airstrikes/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/22202744/AFP__20261221__2311077043__v1__MidRes__PresidentTrumpMakesAnnouncementOnTrumpAccount_1797967664-1200x630.webp"
     },
     {
-      "article": "2026-12-29-owerri-plane-crash-nema-confirms-recovery-of-four-bodies-rescue-of-one-survivor-e1159e3bd5.html",
-      "image": "news/images/2026-12-29-owerri-plane-crash-nema-confirms-recovery-of-four-bodies-rescue-of-one-survivor-e1159e3bd5-source.jpg",
-      "bytes": 43836,
+      "article": "2026-12-30-i-always-thought-sekiro-would-keep-the-crown-but-onimusha-way-of-the-sword-s-perfect-final-7104de8be0.html",
+      "image": "news/images/2026-12-30-i-always-thought-sekiro-would-keep-the-crown-but-onimusha-way-of-the-sword-s-perfect-final-7104de8be0-source.jpg",
+      "bytes": 61832,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/owerri-plane-crash-nema-confirms-recovery-of-four-bodies-rescue-of-one-survivor/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/29110200/WhatsApp-Image-2026-12-29-at-10.29.16-AM_1798538520-1200x630.webp"
+      "source_url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+      "image_url": "https://assetsio.gnwcdn.com/best-of-2026-header-onimusha.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     },
     {
-      "article": "2026-12-29-funeral-held-for-hezbollah-commander-killed-in-israeli-strike-26a506ea80.html",
-      "image": "news/images/2026-12-29-funeral-held-for-hezbollah-commander-killed-in-israeli-strike-26a506ea80-source.jpg",
-      "bytes": 130054,
+      "article": "2026-12-30-four-predictions-for-cybersecurity-in-2027-16fa3cf96f.html",
+      "image": "news/images/2026-12-30-four-predictions-for-cybersecurity-in-2027-16fa3cf96f-source.jpg",
+      "bytes": 247848,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
+      "source_url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600"
     },
     {
-      "article": "2026-12-29-davido-adekunle-gold-others-lead-top-12-nigerian-events-in-2026-7c024ff4ed.html",
-      "image": "news/images/2026-12-29-davido-adekunle-gold-others-lead-top-12-nigerian-events-in-2026-7c024ff4ed-source.jpg",
-      "bytes": 23324,
+      "article": "2026-12-30-democrats-push-war-powers-measure-after-trump-s-strikes-on-cuba-2bbe899db6.html",
+      "image": "news/images/2026-12-30-democrats-push-war-powers-measure-after-trump-s-strikes-on-cuba-2bbe899db6-source.jpg",
+      "bytes": 73232,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/davido-adekunle-gold-others-lead-top-12-nigerian-events-in-2026/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/23093653/afc032e2-bdaf-4151-a99d-eed65ba458a1_1798015013.webp"
+      "source_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg"
     },
     {
-      "article": "2026-12-29-2026-was-the-year-that-ai-changed-security-forever-79117f378a.html",
-      "image": "news/images/2026-12-29-2026-was-the-year-that-ai-changed-security-forever-79117f378a-source.jpg",
-      "bytes": 179306,
+      "article": "2026-12-30-ai-allegations-against-award-winning-australian-writer-prompt-magazine-to-remove-stories-69dc9fbea2.html",
+      "image": "news/images/2026-12-30-ai-allegations-against-award-winning-australian-writer-prompt-magazine-to-remove-stories-69dc9fbea2-source.jpg",
+      "bytes": 634969,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png"
     }
   ],
   "openverse_photos": [],

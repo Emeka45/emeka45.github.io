@@ -1,21 +1,21 @@
 {
-  "started_utc": "2026-12-29T10:17:46.836203+00:00",
-  "finished_utc": "2026-12-29T10:18:05.905925+00:00",
+  "started_utc": "2026-12-30T10:09:07.098637+00:00",
+  "finished_utc": "2026-12-30T10:09:23.039467+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
   "feed_failure_count": 0,
   "feed_failures": [],
-  "total_items": 355,
-  "fresh_items": 324,
-  "corroborated_candidates": 8,
+  "total_items": 356,
+  "fresh_items": 322,
+  "corroborated_candidates": 9,
   "published_count": 5,
   "published_titles": [
-    "Davido, Adekunle Gold, others lead top 12 Nigerian events in 2026",
-    "Owerri plane crash: NEMA confirms recovery of four bodies, rescue of one survivor",
-    "2026 was the year that AI changed security forever",
-    "Funeral held for Hezbollah commander killed in Israeli strike",
-    "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba"
+    "Trump claims US, Cuba hold ‘extremely good talks’ after airstrikes",
+    "Democrats push war powers measure after Trump's strikes on Cuba",
+    "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+    "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+    "Four predictions for cybersecurity in 2027"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
