@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-30T10:09:24.794717+00:00",
+  "finished_utc": "2026-12-31T10:00:29.268241+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,47 +7,49 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-30-trump-claims-us-cuba-hold-extremely-good-talks-after-airstrikes-04424897e2.html",
-      "image": "news/images/2026-12-30-trump-claims-us-cuba-hold-extremely-good-talks-after-airstrikes-04424897e2-source.jpg",
+      "article": "2026-12-31-us-urges-americans-to-consider-leaving-cuba-0d178f88b5.html",
+      "image": "news/images/2026-12-31-us-urges-americans-to-consider-leaving-cuba-0d178f88b5-source.jpg",
       "bytes": 32198,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/trump-claims-us-cuba-hold-extremely-good-talks-after-airstrikes/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://punchng.com/us-urges-americans-to-consider-leaving-cuba/?utm_source=rss.punchng.com&utm_medium=web",
       "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/22202744/AFP__20261221__2311077043__v1__MidRes__PresidentTrumpMakesAnnouncementOnTrumpAccount_1797967664-1200x630.webp"
     },
     {
-      "article": "2026-12-30-i-always-thought-sekiro-would-keep-the-crown-but-onimusha-way-of-the-sword-s-perfect-final-7104de8be0.html",
-      "image": "news/images/2026-12-30-i-always-thought-sekiro-would-keep-the-crown-but-onimusha-way-of-the-sword-s-perfect-final-7104de8be0-source.jpg",
-      "bytes": 61832,
+      "article": "2026-12-31-snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-of-child-safety-settlement-36cc3190ee.html",
+      "image": "news/images/2026-12-31-snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-of-child-safety-settlement-36cc3190ee-source.jpg",
+      "bytes": 37457,
       "provider": "Original news source",
-      "source_url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
-      "image_url": "https://assetsio.gnwcdn.com/best-of-2026-header-onimusha.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "source_url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "article": "2026-12-30-four-predictions-for-cybersecurity-in-2027-16fa3cf96f.html",
-      "image": "news/images/2026-12-30-four-predictions-for-cybersecurity-in-2027-16fa3cf96f-source.jpg",
-      "bytes": 247848,
+      "article": "2026-12-31-odukoya-prays-for-christians-in-troubled-states-warns-against-transactional-faith-vanguard-c2fa50e87c.html",
+      "image": "news/images/2026-12-31-odukoya-prays-for-christians-in-troubled-states-warns-against-transactional-faith-vanguard-c2fa50e87c-source.jpg",
+      "bytes": 20696,
       "provider": "Original news source",
-      "source_url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600"
+      "source_url": "https://punchng.com/dont-call-me-call-jesus-odukoya-tells-church-members/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/11/17090513/IMG_9820_1794902713.webp"
     },
     {
-      "article": "2026-12-30-democrats-push-war-powers-measure-after-trump-s-strikes-on-cuba-2bbe899db6.html",
-      "image": "news/images/2026-12-30-democrats-push-war-powers-measure-after-trump-s-strikes-on-cuba-2bbe899db6-source.jpg",
-      "bytes": 73232,
+      "article": "2026-12-31-new-dune-film-to-be-released-in-china-despite-cancellation-of-premiere-861e71fd7c.html",
+      "image": "news/images/2026-12-31-new-dune-film-to-be-released-in-china-despite-cancellation-of-premiere-861e71fd7c-source.jpg",
+      "bytes": 97229,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg"
-    },
-    {
-      "article": "2026-12-30-ai-allegations-against-award-winning-australian-writer-prompt-magazine-to-remove-stories-69dc9fbea2.html",
-      "image": "news/images/2026-12-30-ai-allegations-against-award-winning-australian-writer-prompt-magazine-to-remove-stories-69dc9fbea2-source.jpg",
-      "bytes": 634969,
-      "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png"
+      "source_url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg"
     }
   ],
-  "openverse_photos": [],
+  "openverse_photos": [
+    {
+      "article": "2026-12-31-ntac-boss-felicitates-christians-urges-peace-peoples-gazette-nigeria-18753de5c7.html",
+      "image": "news/images/2026-12-31-ntac-boss-felicitates-christians-urges-peace-peoples-gazette-nigeria-18753de5c7.jpg",
+      "bytes": 87157,
+      "provider": "Openverse",
+      "creator": "Lisandro M. Enrique",
+      "license": "by-nc-nd",
+      "source_url": "https://www.flickr.com/photos/79614249@N00/40809333932"
+    }
+  ],
   "fallbacks": [],
   "failures": [],
   "remaining_missing_after_run": 0

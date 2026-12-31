@@ -1,21 +1,21 @@
 {
-  "started_utc": "2026-12-30T10:09:07.098637+00:00",
-  "finished_utc": "2026-12-30T10:09:23.039467+00:00",
+  "started_utc": "2026-12-31T10:00:09.289024+00:00",
+  "finished_utc": "2026-12-31T10:00:25.984026+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 30,
   "feed_failure_count": 0,
   "feed_failures": [],
   "total_items": 356,
-  "fresh_items": 322,
-  "corroborated_candidates": 9,
+  "fresh_items": 328,
+  "corroborated_candidates": 15,
   "published_count": 5,
   "published_titles": [
-    "Trump claims US, Cuba hold ‘extremely good talks’ after airstrikes",
-    "Democrats push war powers measure after Trump's strikes on Cuba",
-    "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
-    "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-    "Four predictions for cybersecurity in 2027"
+    "New Dune film to be released in China despite cancellation of premiere",
+    "US urges Americans to consider leaving Cuba",
+    "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "NTAC boss felicitates Christians, urges peace - Peoples Gazette Nigeria",
+    "Odukoya prays for Christians in troubled states, warns against transactional faith - Vanguard News"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }
