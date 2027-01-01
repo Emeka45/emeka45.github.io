@@ -1,21 +1,27 @@
 {
-  "started_utc": "2026-12-31T10:00:09.289024+00:00",
-  "finished_utc": "2026-12-31T10:00:25.984026+00:00",
+  "started_utc": "2027-01-01T10:31:05.591812+00:00",
+  "finished_utc": "2027-01-01T10:31:24.890516+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
-  "feed_success_count": 30,
-  "feed_failure_count": 0,
-  "feed_failures": [],
-  "total_items": 356,
-  "fresh_items": 328,
-  "corroborated_candidates": 15,
+  "feed_success_count": 29,
+  "feed_failure_count": 1,
+  "feed_failures": [
+    {
+      "category": "AI",
+      "url": "https://www.technologyreview.com/feed/",
+      "error": "not well-formed (invalid token): line 262, column 245"
+    }
+  ],
+  "total_items": 346,
+  "fresh_items": 319,
+  "corroborated_candidates": 11,
   "published_count": 5,
   "published_titles": [
-    "New Dune film to be released in China despite cancellation of premiere",
-    "US urges Americans to consider leaving Cuba",
-    "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-    "NTAC boss felicitates Christians, urges peace - Peoples Gazette Nigeria",
-    "Odukoya prays for Christians in troubled states, warns against transactional faith - Vanguard News"
+    "US working to get stranded Americans out of Cuba, Trump says",
+    "Trump raises US auto tariffs on Canada in trade war escalation",
+    "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+    "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+    "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }

@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2026-12-31T10:00:29.268241+00:00",
+  "finished_utc": "2027-01-01T10:31:26.258467+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,49 +7,47 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2026-12-31-us-urges-americans-to-consider-leaving-cuba-0d178f88b5.html",
-      "image": "news/images/2026-12-31-us-urges-americans-to-consider-leaving-cuba-0d178f88b5-source.jpg",
-      "bytes": 32198,
+      "article": "2027-01-01-woolworths-says-cyber-attack-cost-the-australian-supermarket-giant-647m-6d71b28605.html",
+      "image": "news/images/2027-01-01-woolworths-says-cyber-attack-cost-the-australian-supermarket-giant-647m-6d71b28605-source.jpg",
+      "bytes": 162204,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/us-urges-americans-to-consider-leaving-cuba/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/22202744/AFP__20261221__2311077043__v1__MidRes__PresidentTrumpMakesAnnouncementOnTrumpAccount_1797967664-1200x630.webp"
+      "source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
     },
     {
-      "article": "2026-12-31-snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-of-child-safety-settlement-36cc3190ee.html",
-      "image": "news/images/2026-12-31-snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-of-child-safety-settlement-36cc3190ee-source.jpg",
-      "bytes": 37457,
+      "article": "2027-01-01-us-working-to-get-stranded-americans-out-of-cuba-trump-says-2d712e2a1c.html",
+      "image": "news/images/2027-01-01-us-working-to-get-stranded-americans-out-of-cuba-trump-says-2d712e2a1c-source.jpg",
+      "bytes": 149734,
       "provider": "Original news source",
-      "source_url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "source_url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "article": "2026-12-31-odukoya-prays-for-christians-in-troubled-states-warns-against-transactional-faith-vanguard-c2fa50e87c.html",
-      "image": "news/images/2026-12-31-odukoya-prays-for-christians-in-troubled-states-warns-against-transactional-faith-vanguard-c2fa50e87c-source.jpg",
-      "bytes": 20696,
+      "article": "2027-01-01-trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation-dfbafd419d.html",
+      "image": "news/images/2027-01-01-trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation-dfbafd419d-source.jpg",
+      "bytes": 80675,
       "provider": "Original news source",
-      "source_url": "https://punchng.com/dont-call-me-call-jesus-odukoya-tells-church-members/?utm_source=rss.punchng.com&utm_medium=web",
-      "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/11/17090513/IMG_9820_1794902713.webp"
+      "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
     },
     {
-      "article": "2026-12-31-new-dune-film-to-be-released-in-china-despite-cancellation-of-premiere-861e71fd7c.html",
-      "image": "news/images/2026-12-31-new-dune-film-to-be-released-in-china-despite-cancellation-of-premiere-861e71fd7c-source.jpg",
-      "bytes": 97229,
+      "article": "2027-01-01-queen-s-domain-a-very-big-hole-and-the-brilliant-moment-that-changed-everything-b02a45c6cb.html",
+      "image": "news/images/2027-01-01-queen-s-domain-a-very-big-hole-and-the-brilliant-moment-that-changed-everything-b02a45c6cb-source.jpg",
+      "bytes": 140482,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg"
+      "source_url": "https://www.eurogamer.net/queens-domain-best-of-2026",
+      "image_url": "https://assetsio.gnwcdn.com/queens-domain-header-best-2026-no-logo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+    },
+    {
+      "article": "2027-01-01-eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel-029b36343b.html",
+      "image": "news/images/2027-01-01-eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel-029b36343b-source.jpg",
+      "bytes": 58694,
+      "provider": "Original news source",
+      "source_url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg"
     }
   ],
-  "openverse_photos": [
-    {
-      "article": "2026-12-31-ntac-boss-felicitates-christians-urges-peace-peoples-gazette-nigeria-18753de5c7.html",
-      "image": "news/images/2026-12-31-ntac-boss-felicitates-christians-urges-peace-peoples-gazette-nigeria-18753de5c7.jpg",
-      "bytes": 87157,
-      "provider": "Openverse",
-      "creator": "Lisandro M. Enrique",
-      "license": "by-nc-nd",
-      "source_url": "https://www.flickr.com/photos/79614249@N00/40809333932"
-    }
-  ],
+  "openverse_photos": [],
   "fallbacks": [],
   "failures": [],
   "remaining_missing_after_run": 0
