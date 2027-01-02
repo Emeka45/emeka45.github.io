@@ -1,6 +1,6 @@
 {
-  "started_utc": "2027-01-01T10:31:05.591812+00:00",
-  "finished_utc": "2027-01-01T10:31:24.890516+00:00",
+  "started_utc": "2027-01-02T09:47:11.186905+00:00",
+  "finished_utc": "2027-01-02T09:47:27.284364+00:00",
   "mode": "reliable-template-fallback",
   "feed_count": 30,
   "feed_success_count": 29,
@@ -13,15 +13,15 @@
     }
   ],
   "total_items": 346,
-  "fresh_items": 319,
-  "corroborated_candidates": 11,
+  "fresh_items": 320,
+  "corroborated_candidates": 8,
   "published_count": 5,
   "published_titles": [
-    "US working to get stranded Americans out of Cuba, Trump says",
-    "Trump raises US auto tariffs on Canada in trade war escalation",
-    "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-    "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
-    "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
+    "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "Trump signs legislation to ban Chinese cars from US market",
+    "US military confirms dropping ‘mother of all bombs’ on Iranian island",
+    "Bacterial debris can reset cells' internal clocks",
+    "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else"
   ],
   "note": "Publishes original summaries from independently corroborated RSS reports without consuming Gemini quota."
 }

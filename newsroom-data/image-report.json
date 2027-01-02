@@ -1,5 +1,5 @@
 {
-  "finished_utc": "2027-01-01T10:31:26.258467+00:00",
+  "finished_utc": "2027-01-02T09:47:28.972081+00:00",
   "model": "gemini-2.5-flash-image",
   "max_images_per_run": 20,
   "missing_before_run": 5,
@@ -7,44 +7,44 @@
   "generated": [],
   "source_photos": [
     {
-      "article": "2027-01-01-woolworths-says-cyber-attack-cost-the-australian-supermarket-giant-647m-6d71b28605.html",
-      "image": "news/images/2027-01-01-woolworths-says-cyber-attack-cost-the-australian-supermarket-giant-647m-6d71b28605-source.jpg",
-      "bytes": 162204,
+      "article": "2027-01-02-us-military-confirms-dropping-mother-of-all-bombs-on-iranian-island-e2403ec9e3.html",
+      "image": "news/images/2027-01-02-us-military-confirms-dropping-mother-of-all-bombs-on-iranian-island-e2403ec9e3-source.jpg",
+      "bytes": 48224,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
+      "source_url": "https://punchng.com/us-military-confirms-dropping-mother-of-all-bombs-on-iranian-island/?utm_source=rss.punchng.com&utm_medium=web",
+      "image_url": "https://cdn.punchng.com/wp-content/uploads/2027/01/02094218/AFP__20270102__E3TW6WF__v3__MidRes__TopshotUsIranIsraelWar_1798879338-1200x630.webp"
     },
     {
-      "article": "2027-01-01-us-working-to-get-stranded-americans-out-of-cuba-trump-says-2d712e2a1c.html",
-      "image": "news/images/2027-01-01-us-working-to-get-stranded-americans-out-of-cuba-trump-says-2d712e2a1c-source.jpg",
-      "bytes": 149734,
+      "article": "2027-01-02-trump-signs-legislation-to-ban-chinese-cars-from-us-market-46f70e1036.html",
+      "image": "news/images/2027-01-02-trump-signs-legislation-to-ban-chinese-cars-from-us-market-46f70e1036-source.jpg",
+      "bytes": 136111,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
     },
     {
-      "article": "2027-01-01-trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation-dfbafd419d.html",
-      "image": "news/images/2027-01-01-trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation-dfbafd419d-source.jpg",
-      "bytes": 80675,
+      "article": "2027-01-02-gta-6-s-credited-boobie-ike-hits-back-at-lawsuit-claiming-the-character-was-based-on-someo-732f8ca1fa.html",
+      "image": "news/images/2027-01-02-gta-6-s-credited-boobie-ike-hits-back-at-lawsuit-claiming-the-character-was-based-on-someo-732f8ca1fa-source.jpg",
+      "bytes": 684740,
       "provider": "Original news source",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+      "source_url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "image_url": "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     },
     {
-      "article": "2027-01-01-queen-s-domain-a-very-big-hole-and-the-brilliant-moment-that-changed-everything-b02a45c6cb.html",
-      "image": "news/images/2027-01-01-queen-s-domain-a-very-big-hole-and-the-brilliant-moment-that-changed-everything-b02a45c6cb-source.jpg",
-      "bytes": 140482,
+      "article": "2027-01-02-bacterial-debris-can-reset-cells-internal-clocks-5466ccfae0.html",
+      "image": "news/images/2027-01-02-bacterial-debris-can-reset-cells-internal-clocks-5466ccfae0-source.jpg",
+      "bytes": 137108,
       "provider": "Original news source",
-      "source_url": "https://www.eurogamer.net/queens-domain-best-of-2026",
-      "image_url": "https://assetsio.gnwcdn.com/queens-domain-header-best-2026-no-logo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "source_url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg"
     },
     {
-      "article": "2027-01-01-eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel-029b36343b.html",
-      "image": "news/images/2027-01-01-eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel-029b36343b-source.jpg",
-      "bytes": 58694,
+      "article": "2027-01-02-analysis-trump-reignites-iran-war-and-readies-for-fight-with-congress-0a780be3f4.html",
+      "image": "news/images/2027-01-02-analysis-trump-reignites-iran-war-and-readies-for-fight-with-congress-0a780be3f4-source.jpg",
+      "bytes": 59682,
       "provider": "Original news source",
-      "source_url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg"
+      "source_url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg"
     }
   ],
   "openverse_photos": [],
